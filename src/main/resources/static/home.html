@@ -1,0 +1,2469 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TESTWEB.GG - Top Đội Hình ĐTCL Mùa 19</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-body: #090d16;
+      --bg-topbar: rgba(13, 19, 31, 0.88);
+      --bg-panel: rgba(18, 25, 40, 0.86);
+      --bg-card: rgba(23, 33, 52, 0.88);
+      --bg-card-hover: rgba(30, 43, 68, 0.96);
+      --border-color: rgba(148, 163, 184, 0.14);
+      --border-highlight: rgba(148, 163, 184, 0.28);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-blue: #38bdf8;
+      --accent-gold: #f0c44d;
+      --accent-purple: #8b5cf6;
+      --accent-teal: #2dd4bf;
+      --tier-s-bg: linear-gradient(135deg, #ff5f6d 0%, #e11d48 100%);
+      --tier-a-bg: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+      --tier-b-bg: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+      --tier-c-bg: linear-gradient(135deg, #94a3b8 0%, #475569 100%);
+      --cost-1: #8f96a3;
+      --cost-2: #22c55e;
+      --cost-3: #3b82f6;
+      --cost-4: #a855f7;
+      --cost-5: #eab308;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-body);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(139, 92, 246, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 88% 15%, rgba(56, 189, 248, 0.11) 0%, transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(20, 184, 166, 0.08) 0%, transparent 45%);
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    /* Top Header */
+    .top-header {
+      background: var(--bg-topbar);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 11px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, rgba(240, 196, 77, 0.2), rgba(139, 92, 246, 0.25));
+      border: 1px solid rgba(240, 196, 77, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-gold);
+    }
+
+    .brand-text-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      line-height: 1.05;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      width: 220px;
+      height: 38px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border-color);
+      border-radius: 9px;
+      padding: 0 36px 0 13px;
+      color: var(--text-main);
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s, width 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
+      width: 260px;
+    }
+
+    .search-box input::placeholder {
+      color: #64748b;
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 11px;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .user-menu-wrap {
+      position: relative;
+    }
+
+    .user-avatar-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(23, 33, 52, 0.85);
+      border: 1px solid var(--border-color);
+      border-radius: 999px;
+      padding: 4px 12px 4px 5px;
+      color: var(--text-main);
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      font-family: inherit;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .user-avatar-btn:hover {
+      border-color: var(--accent-gold);
+      background: rgba(30, 41, 59, 0.95);
+    }
+
+    .user-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(240, 196, 77, 0.22), rgba(56, 189, 248, 0.18));
+      border: 1px solid rgba(240, 196, 77, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-gold);
+    }
+
+    .user-dropdown {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      width: 200px;
+      background: #121927;
+      border: 1px solid var(--border-highlight);
+      border-radius: 10px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+      z-index: 100;
+      overflow: hidden;
+    }
+
+    .user-dropdown.open {
+      display: block;
+    }
+
+    .dropdown-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .dropdown-header strong {
+      display: block;
+      color: #ffffff;
+      font-size: 13.5px;
+      margin-top: 3px;
+    }
+
+    .dropdown-item {
+      width: 100%;
+      padding: 11px 14px;
+      background: none;
+      border: none;
+      text-align: left;
+      color: #f87171;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.15s;
+    }
+
+    .dropdown-item:hover {
+      background: rgba(239, 68, 68, 0.12);
+    }
+
+    /* Sub Navigation Bar */
+    .sub-navbar {
+      background: rgba(13, 19, 31, 0.72);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex: 1;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 4px;
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-decoration: none;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      background: none;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      letter-spacing: 0.5px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .nav-link:hover {
+      color: #ffffff;
+    }
+
+    .nav-link.active {
+      color: #ffffff;
+      border-bottom-color: var(--accent-gold);
+    }
+
+    .nav-link.active svg {
+      color: var(--accent-gold);
+    }
+
+    .btn-build-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(240, 196, 77, 0.15), rgba(240, 196, 77, 0.06));
+      border: 1px solid rgba(240, 196, 77, 0.35);
+      color: var(--accent-gold);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-build-nav:hover {
+      background: linear-gradient(135deg, #f3cb57, #e0ab2b);
+      border-color: var(--accent-gold);
+      color: #0b0f19;
+      box-shadow: 0 4px 16px rgba(240, 196, 77, 0.28);
+    }
+
+    /* Page Container */
+    .page-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 22px 24px 60px;
+    }
+
+    /* Announcement Banner */
+    .meta-banner {
+      background: linear-gradient(90deg, rgba(45, 212, 191, 0.16), rgba(56, 189, 248, 0.1));
+      border: 1px solid rgba(45, 212, 191, 0.32);
+      color: #99f6e4;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 20px rgba(20, 184, 166, 0.08);
+    }
+
+    .meta-banner-icon {
+      color: var(--accent-teal);
+      display: flex;
+      flex-shrink: 0;
+    }
+
+    /* Hero / Title Section */
+    .breadcrumb {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .page-title {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      letter-spacing: 0.2px;
+    }
+
+    .page-desc {
+      font-size: 14px;
+      color: #9fb0c4;
+      line-height: 1.6;
+      margin-bottom: 22px;
+      max-width: 960px;
+    }
+
+    /* Filter Toolbar */
+    .filter-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pills {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .filter-tab {
+      padding: 7px 14px;
+      border-radius: 7px;
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .filter-tab:hover {
+      background: rgba(255, 255, 255, 0.07);
+      color: #ffffff;
+    }
+
+    .filter-tab.active {
+      background: #253449;
+      color: #ffffff;
+      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+    }
+
+    .filter-tab.create-comp-btn {
+      color: var(--accent-gold);
+      font-weight: 600;
+      background: rgba(240, 196, 77, 0.08);
+    }
+
+    .filter-tab.create-comp-btn:hover {
+      background: rgba(240, 196, 77, 0.2);
+      color: #fde073;
+    }
+
+    .new-badge {
+      background: linear-gradient(135deg, #f43f5e, #e11d48);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1.5px 5.5px;
+      border-radius: 4px;
+    }
+
+    .btn-sort-tier {
+      padding: 8px 16px;
+      border-radius: 9px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-color);
+      color: #e2e8f0;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn-sort-tier:hover,
+    .btn-sort-tier.active {
+      border-color: var(--accent-blue);
+      background: rgba(56, 189, 248, 0.12);
+      color: #ffffff;
+    }
+
+    /* Main Content Panel */
+    .content-box {
+      background: var(--bg-panel);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px;
+      min-height: 400px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .comp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .comp-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: 290px 1fr auto;
+      align-items: center;
+      gap: 20px;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .comp-row:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-highlight);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    @media (max-width: 900px) {
+      .comp-row {
+        grid-template-columns: 1fr;
+      }
+      .comp-champs {
+        justify-content: flex-start;
+      }
+    }
+
+    .comp-info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .comp-title-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .tier-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .tier-S { background: var(--tier-s-bg); border: 1px solid rgba(255, 130, 140, 0.45); }
+    .tier-A { background: var(--tier-a-bg); border: 1px solid rgba(253, 224, 71, 0.45); color: #0f172a; }
+    .tier-B { background: var(--tier-b-bg); border: 1px solid rgba(125, 211, 252, 0.45); color: #0f172a; }
+    .tier-C { background: var(--tier-c-bg); border: 1px solid rgba(203, 213, 225, 0.35); }
+
+    .comp-title-wrap h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .comp-name-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .comp-tag {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--accent-blue);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .comp-tag.user-tag {
+      background: rgba(240, 196, 77, 0.15);
+      border-color: rgba(240, 196, 77, 0.3);
+      color: var(--accent-gold);
+    }
+
+    .comp-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .comp-champs {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .comp-champ-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      width: 46px;
+    }
+
+    .mini-stars {
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+      min-height: 10px;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+    }
+
+    .mini-stars.star-1 { color: #94a3b8; }
+    .mini-stars.star-2 { color: #38bdf8; }
+    .mini-stars.star-3 { color: #facc15; text-shadow: 0 0 6px rgba(250, 204, 21, 0.65); }
+
+    .mini-champ {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid var(--cost-1);
+      position: relative;
+      background: #0c1219;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+      transition: transform 0.15s ease;
+    }
+
+    .mini-champ.is-carry {
+      box-shadow: 0 0 10px rgba(240, 196, 77, 0.45);
+    }
+
+    .mini-items-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      min-height: 14px;
+    }
+
+    .mini-item-icon {
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      object-fit: cover;
+      background: #090d16;
+      display: block;
+    }
+
+    .mini-champ:hover {
+      transform: scale(1.08);
+      z-index: 2;
+    }
+
+    .mini-champ img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mini-champ.cost-1 { border-color: var(--cost-1); }
+    .mini-champ.cost-2 { border-color: var(--cost-2); }
+    .mini-champ.cost-3 { border-color: var(--cost-3); }
+    .mini-champ.cost-4 { border-color: var(--cost-4); }
+    .mini-champ.cost-5 { border-color: var(--cost-5); }
+
+    .btn-open-builder {
+      padding: 9px 14px;
+      border-radius: 8px;
+      background: rgba(37, 52, 73, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: #f1f5f9;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-open-builder:hover {
+      background: linear-gradient(135deg, #f3cb57, #e0ab2b);
+      border-color: var(--accent-gold);
+      color: #0b0f19;
+    }
+
+    /* Champions & Items Grid Views */
+    .sub-filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 12px;
+    }
+
+    .catalog-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 12px 8px;
+      text-align: center;
+      transition: transform 0.15s, border-color 0.15s, background 0.15s;
+    }
+
+    .catalog-card:hover {
+      transform: translateY(-2px);
+      background: var(--bg-card-hover);
+      border-color: var(--border-highlight);
+    }
+
+    .catalog-card img {
+      width: 68px;
+      height: 68px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 8px;
+      border: 2px solid #354b66;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    }
+
+    .catalog-card .name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .catalog-card .meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .odds-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    .odds-table th,
+    .odds-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-color);
+      text-align: center;
+    }
+
+    .odds-table th {
+      font-family: 'Chakra Petch', sans-serif;
+      color: #cbd5e1;
+      font-weight: 700;
+      background: rgba(15, 23, 42, 0.65);
+    }
+
+    .odds-table tbody tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    /* Hover Dropdown for Tạo đội hình / Xây dựng đội hình */
+    .build-dropdown-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .build-dropdown-menu {
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      min-width: 220px;
+      background: #121927;
+      border: 1px solid var(--border-highlight);
+      border-radius: 10px;
+      padding: 6px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-4px);
+      transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s;
+      z-index: 120;
+    }
+
+    .build-dropdown-wrap.align-left .build-dropdown-menu {
+      left: 0;
+      right: auto;
+    }
+
+    .build-dropdown-wrap::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      height: 10px;
+    }
+
+    .build-dropdown-wrap:hover .build-dropdown-menu,
+    .build-dropdown-wrap:focus-within .build-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .build-dd-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 7px;
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .build-dd-item:hover {
+      background: rgba(255, 255, 255, 0.07);
+      color: #ffffff;
+    }
+
+    .build-dd-item.ml-option {
+      color: #c4b5fd;
+    }
+
+    .build-dd-item.ml-option:hover {
+      background: rgba(139, 92, 246, 0.18);
+      color: #ffffff;
+    }
+
+    .ml-pill-badge {
+      margin-left: auto;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+      color: #ffffff;
+    }
+
+    /* ML Team Builder Section */
+    .ml-pool-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+      max-height: 440px;
+      overflow-y: auto;
+    }
+
+    .ml-pool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+      gap: 10px;
+    }
+
+    .ml-champ-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s, background 0.15s, box-shadow 0.15s;
+      user-select: none;
+    }
+
+    .ml-champ-card:hover {
+      transform: translateY(-2px);
+      background: var(--bg-card-hover);
+      border-color: var(--border-highlight);
+    }
+
+    .ml-champ-card.selected {
+      border-color: var(--accent-gold) !important;
+      background: rgba(240, 196, 77, 0.12);
+      box-shadow: 0 0 14px rgba(240, 196, 77, 0.25);
+    }
+
+    .ml-champ-card .ml-check-badge {
+      display: none;
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      color: #0b0f19;
+      font-size: 12px;
+      font-weight: 800;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    }
+
+    .ml-champ-card.selected .ml-check-badge {
+      display: flex;
+    }
+
+    .ml-champ-card img {
+      width: 56px;
+      height: 56px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 2px solid #475569;
+      margin-bottom: 6px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .ml-champ-card .ml-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ml-champ-card .ml-meta {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .ml-selected-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .ml-selected-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .ml-selected-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .ml-count-pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      color: #c4b5fd;
+    }
+
+    .ml-selected-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-ml-clear {
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-ml-clear:hover {
+      border-color: #ef4444;
+      color: #fca5a5;
+    }
+
+    .btn-ml-suggest {
+      padding: 9px 20px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+      border: 1px solid rgba(167, 139, 250, 0.45);
+      color: #ffffff;
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
+      transition: all 0.2s;
+    }
+
+    .btn-ml-suggest:hover:not(:disabled) {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(139, 92, 246, 0.45);
+    }
+
+    .btn-ml-suggest:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .ml-selected-slots {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .ml-selected-slot {
+      width: 148px;
+      height: 58px;
+      border-radius: 10px;
+      border: 1.5px dashed rgba(148, 163, 184, 0.28);
+      background: rgba(15, 23, 42, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 12px;
+      padding: 6px 10px;
+      gap: 10px;
+      position: relative;
+    }
+
+    .ml-selected-slot.filled {
+      border-style: solid;
+      border-color: rgba(240, 196, 77, 0.55);
+      background: var(--bg-card);
+      justify-content: flex-start;
+      color: #ffffff;
+    }
+
+    .ml-selected-slot.filled img {
+      width: 40px;
+      height: 40px;
+      border-radius: 7px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .ml-slot-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .ml-slot-name {
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ml-slot-cost {
+      font-size: 11px;
+      color: var(--accent-gold);
+    }
+
+    .ml-slot-remove {
+      background: rgba(239, 68, 68, 0.16);
+      border: none;
+      color: #fca5a5;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ml-slot-remove:hover {
+      background: #ef4444;
+      color: #ffffff;
+    }
+
+    .ml-results-section {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ml-notice {
+      font-size: 12.5px;
+      color: #f87171;
+      margin-bottom: 8px;
+      display: none;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent-gold);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="top-header">
+    <a href="home.html" class="brand-block">
+      <div class="brand-logo-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+      </div>
+      <div class="brand-text-col">
+        <span class="brand-title">TESTWEB.GG</span>
+        <span class="brand-sub">Guides &amp; Stats • Mùa 19</span>
+      </div>
+    </a>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="text" id="home-search" placeholder="Tìm trên TESTWEB..." aria-label="Tìm đội hình hoặc tướng">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="user-menu-wrap">
+        <button type="button" class="user-avatar-btn" id="user-menu-btn" aria-haspopup="true" aria-expanded="false">
+          <span class="user-circle" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </span>
+          <span id="header-username">Tài khoản</span>
+        </button>
+        <div class="user-dropdown" id="user-dropdown">
+          <div class="dropdown-header">
+            Đang đăng nhập:
+            <strong id="dropdown-username">User</strong>
+          </div>
+          <button type="button" class="dropdown-item" id="btn-logout">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>
+            </svg>
+            <span>Đăng xuất</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sub Navbar -->
+  <nav class="sub-navbar" aria-label="Điều hướng chính">
+    <div class="nav-links">
+      <button type="button" class="nav-link active" data-section="comps">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+        </svg>
+        <span>ĐỘI HÌNH MÙA 19</span>
+      </button>
+      <button type="button" class="nav-link" data-section="champions">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <span>TƯỚNG</span>
+      </button>
+      <button type="button" class="nav-link" data-section="items">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+        </svg>
+        <span>TRANG BỊ</span>
+      </button>
+      <button type="button" class="nav-link" data-section="odds">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+        </svg>
+        <span>BẢNG TỶ LỆ</span>
+      </button>
+    </div>
+
+    <div class="build-dropdown-wrap">
+      <a href="builder.html" class="btn-build-nav" id="nav-build-comp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+        </svg>
+        <span>Xây dựng đội hình</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </a>
+      <div class="build-dropdown-menu">
+        <a href="builder.html" class="build-dd-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+          <span>Tạo đội hình thủ công</span>
+        </a>
+        <button type="button" class="build-dd-item ml-option" onclick="openMLBuilderSection()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z"/>
+          </svg>
+          <span>Tạo ĐH theo ML</span>
+          <span class="ml-pill-badge">AI</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Page Content -->
+  <main class="page-container">
+    <div class="meta-banner">
+      <span class="meta-banner-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </span>
+      <span>Đã cập nhật xong meta mùa 19: Nhạc Hội Muôn Màu, chúc cậu chủ thắng lớn!</span>
+    </div>
+
+    <!-- Section: Comps (Default) -->
+    <section id="section-comps">
+      <div class="breadcrumb">MetaTFT / Đội Hình DTCL</div>
+      <h1 class="page-title">Top Đội Hình DTCL Mạnh Nhất Mùa 19 [Phiên Bản 19.1B]</h1>
+      <p class="page-desc">
+        Tổng hợp top đội hình DTCL mạnh nhất mùa 19 phiên bản 19.1B trong META TFT hiện tại, được hỗ trợ bởi dữ liệu. Nhấn vào từng đội hình để mở và chỉnh sửa trực tiếp trong Builder.
+      </p>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-tab active" data-filter="ALL">Tất Cả</button>
+          <button type="button" class="filter-tab" data-filter="S">Tier S</button>
+          <button type="button" class="filter-tab" data-filter="A">Tier A</button>
+          <button type="button" class="filter-tab" data-filter="B">Tier B</button>
+          <button type="button" class="filter-tab" data-filter="C">Tier C</button>
+          <button type="button" class="filter-tab" data-filter="AUGMENT">Lõi</button>
+          <button type="button" class="filter-tab" data-filter="NEW"><span class="new-badge">N</span> New</button>
+          <div class="build-dropdown-wrap align-left">
+            <a href="builder.html" class="filter-tab create-comp-btn" id="tab-create-comp">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <span>Tạo đội hình</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </a>
+            <div class="build-dropdown-menu">
+              <a href="builder.html" class="build-dd-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+                <span>Tạo đội hình thủ công</span>
+              </a>
+              <button type="button" class="build-dd-item ml-option" onclick="openMLBuilderSection()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z"/>
+                </svg>
+                <span>Tạo ĐH theo ML</span>
+                <span class="ml-pill-badge">AI</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="btn-sort-tier" id="btn-sort-tier">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/>
+          </svg>
+          <span>Xếp tier</span>
+        </button>
+      </div>
+
+      <div class="content-box">
+        <div id="comps-list" class="comp-list"></div>
+      </div>
+    </section>
+
+    <!-- Section: Champions -->
+    <section id="section-champions" style="display: none;">
+      <div class="breadcrumb">MetaTFT / Kho Tướng Mùa 19</div>
+      <h1 class="page-title">Danh Sách Tướng ĐTCL Mùa 19 (93 Tướng)</h1>
+      <p class="page-desc">Toàn bộ tướng thuộc Nhạc Hội Muôn Màu đã được cắt chuẩn 1:1 kèm phân loại theo giá vàng.</p>
+      <div class="sub-filter-bar">
+        <div class="filter-pills">
+          <button type="button" class="filter-tab active" data-cost-filter="ALL">Tất Cả</button>
+          <button type="button" class="filter-tab" data-cost-filter="1">1 Vàng</button>
+          <button type="button" class="filter-tab" data-cost-filter="2">2 Vàng</button>
+          <button type="button" class="filter-tab" data-cost-filter="3">3 Vàng</button>
+          <button type="button" class="filter-tab" data-cost-filter="4">4 Vàng</button>
+          <button type="button" class="filter-tab" data-cost-filter="5">5+ Vàng</button>
+        </div>
+      </div>
+      <div class="content-box">
+        <div id="home-champions-grid" class="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section: Items -->
+    <section id="section-items" style="display: none;">
+      <div class="breadcrumb">MetaTFT / Kho Trang Bị</div>
+      <h1 class="page-title">Danh Sách Trang Bị ĐTCL (36 Trang Bị)</h1>
+      <p class="page-desc">Danh sách đầy đủ các trang bị chuẩn hóa trong Đấu Trường Chân Lý.</p>
+      <div class="content-box">
+        <div id="home-items-grid" class="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section: Roll Odds -->
+    <section id="section-odds" style="display: none;">
+      <div class="breadcrumb">MetaTFT / Bảng Tỷ Lệ</div>
+      <h1 class="page-title">Bảng Tỷ Lệ Ra Tướng Theo Cấp Độ</h1>
+      <p class="page-desc">Tỷ lệ xuất hiện tướng theo giá vàng tại từng cấp độ cửa hàng.</p>
+      <div class="content-box">
+        <table class="odds-table">
+          <thead>
+            <tr>
+              <th>Cấp độ</th>
+              <th style="color: var(--cost-1);">1 Vàng</th>
+              <th style="color: var(--cost-2);">2 Vàng</th>
+              <th style="color: var(--cost-3);">3 Vàng</th>
+              <th style="color: var(--cost-4);">4 Vàng</th>
+              <th style="color: var(--cost-5);">5 Vàng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Cấp 3</td><td>75%</td><td>25%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+            <tr><td>Cấp 4</td><td>55%</td><td>30%</td><td>15%</td><td>0%</td><td>0%</td></tr>
+            <tr><td>Cấp 5</td><td>45%</td><td>33%</td><td>20%</td><td>2%</td><td>0%</td></tr>
+            <tr><td>Cấp 6</td><td>30%</td><td>40%</td><td>25%</td><td>5%</td><td>0%</td></tr>
+            <tr><td>Cấp 7</td><td>19%</td><td>30%</td><td>40%</td><td>10%</td><td>1%</td></tr>
+            <tr><td>Cấp 8</td><td>18%</td><td>25%</td><td>32%</td><td>22%</td><td>3%</td></tr>
+            <tr><td>Cấp 9</td><td>15%</td><td>20%</td><td>25%</td><td>30%</td><td>10%</td></tr>
+            <tr><td>Cấp 10</td><td>5%</td><td>10%</td><td>20%</td><td>40%</td><td>25%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section: ML Team Builder -->
+    <section id="section-ml-builder" style="display: none;">
+      <div class="breadcrumb">MetaTFT / Đội Hình DTCL / Mô hình ML</div>
+      <h1 class="page-title">Xây dựng đội hình theo mô hình ML</h1>
+      <p class="page-desc">
+        Chọn tối thiểu 3 – tối đa 4 tướng bắt buộc để thuật toán chạy mô hình tối ưu tộc/hệ (ràng buộc mới: <strong>tối thiểu 9 tộc/hệ kích hoạt</strong>).
+      </p>
+
+      <div class="filter-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-tab active" data-ml-cost="ALL">Tất Cả</button>
+          <button type="button" class="filter-tab" data-ml-cost="1">1 vàng</button>
+          <button type="button" class="filter-tab" data-ml-cost="2">2 vàng</button>
+          <button type="button" class="filter-tab" data-ml-cost="3">3 vàng</button>
+          <button type="button" class="filter-tab" data-ml-cost="4">4 vàng</button>
+          <button type="button" class="filter-tab" data-ml-cost="5">5 vàng</button>
+          <a href="builder.html" class="filter-tab create-comp-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+            </svg>
+            <span>Tạo đội hình</span>
+          </a>
+        </div>
+
+        <button type="button" class="btn-sort-tier" onclick="switchHomeSection('comps')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+          </svg>
+          <span>Quay lại Đội hình</span>
+        </button>
+      </div>
+
+      <!-- Center Pool of All Champions -->
+      <div class="ml-pool-box">
+        <div id="ml-pool-grid" class="ml-pool-grid"></div>
+      </div>
+
+      <!-- Bottom Selected Champions & Suggest Action -->
+      <div class="ml-selected-box">
+        <div class="ml-selected-header">
+          <div class="ml-selected-title">
+            <span>Các tướng đã chọn (Chọn tối thiểu 3 - tối đa 4 tướng)</span>
+            <span class="ml-count-pill" id="ml-selected-count">0 / 4</span>
+          </div>
+          <div class="ml-selected-actions">
+            <label for="ml-max-slots" style="font-size:12.5px;color:var(--text-muted);display:inline-flex;align-items:center;gap:6px;">
+              <span>Số slot:</span>
+              <select id="ml-max-slots" style="background:rgba(15,23,42,0.85);border:1px solid var(--border-color);color:#fff;padding:6px 10px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;">
+                <option value="6">6 tướng</option>
+                <option value="7">7 tướng</option>
+                <option value="8">8 tướng</option>
+                <option value="9" selected>9 tướng</option>
+                <option value="10">10 tướng</option>
+              </select>
+            </label>
+            <button type="button" class="btn-ml-clear" id="btn-ml-clear">Xóa chọn</button>
+            <button type="button" class="btn-ml-suggest" id="btn-ml-suggest" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+              <span>Gợi ý đội hình</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="ml-notice" class="ml-notice"></div>
+        <div id="ml-selected-slots" class="ml-selected-slots"></div>
+        <div id="ml-results-section" class="ml-results-section"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const rawUser = localStorage.getItem('tft_user') || sessionStorage.getItem('tft_user');
+    if (!rawUser) {
+      window.location.replace('login.html');
+    }
+
+    let currentUser = { username: 'Người chơi' };
+    try {
+      if (rawUser) currentUser = JSON.parse(rawUser);
+    } catch {}
+
+    document.getElementById('header-username').textContent = currentUser.username || 'Tài khoản';
+    document.getElementById('dropdown-username').textContent = currentUser.username || 'Tài khoản';
+
+    const userMenuBtn = document.getElementById('user-menu-btn');
+    const userDropdown = document.getElementById('user-dropdown');
+    userMenuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = userDropdown.classList.toggle('open');
+      userMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    document.addEventListener('click', () => {
+      userDropdown.classList.remove('open');
+      userMenuBtn.setAttribute('aria-expanded', 'false');
+    });
+
+    document.getElementById('btn-logout').addEventListener('click', () => {
+      localStorage.removeItem('tft_user');
+      sessionStorage.removeItem('tft_user');
+      window.location.href = 'login.html';
+    });
+
+    const ASSET_VER = '?v=20261206_champs_v5';
+    let allChampions = [];
+    let allTraits = [];
+    let allItems = [];
+    let currentFilter = 'ALL';
+    let currentCostFilter = 'ALL';
+    let mlCostFilter = 'ALL';
+    let mlSelectedChampions = [];
+    let sortByTierAsc = false;
+    let searchKeyword = '';
+
+    const META_COMPS = [
+      {
+        id: 'meta-kda',
+        name: 'K/DA Ahri Pháp Sư',
+        tier: 'S',
+        playstyle: 'Fast 8',
+        isNew: true,
+        traits: ['K/DA', 'Pháp Sư', 'Vệ Sĩ'],
+        champions: ['Lillia', 'Neeko', 'Ahri', 'Akali', 'Sona', 'Evelynn', 'Kai\'Sa', 'Leona'],
+        recommendedItems: {
+          'Ahri': ['blue_blessing.png', 'glamorous_gauntlet.png', 'rabadons_ascended_deathcap.png'],
+          'Neeko': ['warmogs_pride.png', 'dvarapala_stoneplate.png', 'dragons_will.png']
+        }
+      },
+      {
+        id: 'meta-ionic',
+        name: 'Ionic Spark Annie Reroll',
+        tier: 'S',
+        playstyle: 'Reroll 3 Sao',
+        isNew: true,
+        traits: ['Ionic Spark', 'Pháp Sư', 'Dũng Sĩ'],
+        champions: ['Annie', 'Briar', 'Elise', 'Lux', 'Tibbers', 'Jinx', 'Aurora', 'Gwen'],
+        recommendedItems: {
+          'Annie': ['spear_of_hirana.png', 'guinsoos_reckoning.png', 'glamorous_gauntlet.png'],
+          'Tibbers': ['sunlight_cape.png', 'warmogs_pride.png']
+        }
+      },
+      {
+        id: 'meta-heartsteel',
+        name: 'Heartsteel Ezreal Chủ Lực',
+        tier: 'A',
+        playstyle: 'Fast 8',
+        isNew: false,
+        traits: ['Heartsteel', 'Tái Diễn', 'Chủ Xướng'],
+        champions: ['Kayn', 'Sett', 'Ezreal', 'Yone', 'Aphelios', 'K\'Sante', 'Alune', 'Sona'],
+        recommendedItems: {
+          'Ezreal': ['blue_blessing.png', 'zenith_edge.png', 'eternal_whisper.png'],
+          'Sett': ['warmogs_pride.png', 'rosethorn_vest.png']
+        }
+      },
+      {
+        id: 'meta-pentakill',
+        name: 'Pentakill Karthus Viego',
+        tier: 'A',
+        playstyle: 'Fast 8',
+        isNew: false,
+        traits: ['Pentakill', 'Pháp Sư', 'Biên Đạo'],
+        champions: ['Olaf', 'Gnar', 'Karthus', 'Viego', 'Kayle', 'Yorick', 'Mordekaiser', 'Sona'],
+        recommendedItems: {
+          'Karthus': ['spear_of_hirana.png', 'glamorous_gauntlet.png', 'rabadons_ascended_deathcap.png'],
+          'Viego': ['blessed_bloodthirster.png', 'titans_vow.png']
+        }
+      },
+      {
+        id: 'meta-jazz',
+        name: 'Jazz Miss Fortune',
+        tier: 'B',
+        playstyle: 'Slow Roll',
+        isNew: false,
+        traits: ['Jazz', 'Tạo Hit', 'Đô Vật'],
+        champions: ['Lucian', 'Galio', 'Bard', 'Smeech', 'Miss Fortune', 'Senna', 'Tristana'],
+        recommendedItems: {
+          'Miss Fortune': ['guinsoos_reckoning.png', 'eternal_whisper.png', 'zenith_edge.png'],
+          'Galio': ['dvarapala_stoneplate.png', 'warmogs_pride.png']
+        }
+      }
+    ];
+
+    let savedUserComps = [];
+
+    async function loadHomeData() {
+      try {
+        const [cRes, tRes, iRes] = await Promise.all([
+          fetch('champions.json' + ASSET_VER),
+          fetch('traits.json' + ASSET_VER),
+          fetch('items.json' + ASSET_VER)
+        ]);
+        allChampions = await cRes.json();
+        allTraits = await tRes.json();
+        allItems = await iRes.json();
+      } catch (e) {
+        console.error('Failed to load static data:', e);
+      }
+
+      // 1. Load locally saved comps (saved directly from Builder)
+      let localSaved = [];
+      try {
+        localSaved = JSON.parse(localStorage.getItem('tft_saved_comps') || '[]');
+        if (!Array.isArray(localSaved)) localSaved = [];
+      } catch {
+        localSaved = [];
+      }
+
+      // 2. Load backend saved comps if running
+      let backendSaved = [];
+      try {
+        const res = await fetch('http://localhost:8080/api/comps');
+        if (res.ok) {
+          const list = await res.json();
+          backendSaved = (list || []).map(comp => ({
+            id: comp.id,
+            name: comp.name || 'Đội hình đã lưu',
+            tier: comp.tier || 'S',
+            playstyle: comp.playstyle || 'Fast 8',
+            isUserSaved: true,
+            traits: [],
+            champions: (comp.units || []).map(u => u.championName).filter(Boolean),
+            units: comp.units || []
+          }));
+        }
+      } catch {
+        // Backend offline
+      }
+
+      // Merge localSaved + backendSaved without duplicates (localSaved first as most recent)
+      const seenIds = new Set();
+      savedUserComps = [];
+      [...localSaved, ...backendSaved].forEach(item => {
+        const key = String(item.id);
+        if (!seenIds.has(key)) {
+          seenIds.add(key);
+          savedUserComps.push({ ...item, isUserSaved: true });
+        }
+      });
+
+      renderComps();
+      renderChampionsCatalog();
+      renderItemsCatalog();
+      renderMLPool();
+      renderMLSelected();
+    }
+
+    function findChampionObj(name) {
+      return allChampions.find(c => c.name.toLowerCase() === String(name).toLowerCase());
+    }
+
+    function findChampionObjById(id) {
+      return allChampions.find(c => c.id === id);
+    }
+
+    function resolveUnitItems(unit, comp) {
+      if (unit && Array.isArray(unit.items) && unit.items.length > 0) {
+        return unit.items.slice(0, 3);
+      }
+      if (unit && Array.isArray(unit.itemIds) && unit.itemIds.length > 0) {
+        return unit.itemIds
+          .map(iid => allItems.find(it => it.id === iid))
+          .filter(Boolean)
+          .slice(0, 3);
+      }
+      if (comp && comp.recommendedItems && unit && unit.championName) {
+        const recFiles = comp.recommendedItems[unit.championName];
+        if (Array.isArray(recFiles)) {
+          return recFiles.map(fn => {
+            const found = allItems.find(it => (it.iconUrl || '').endsWith('/' + fn));
+            return found || { name: fn.replace('.png', ''), iconUrl: 'images/items/' + fn };
+          }).slice(0, 3);
+        }
+      }
+      return [];
+    }
+
+    function renderComps() {
+      const container = document.getElementById('comps-list');
+      let list = [...savedUserComps, ...META_COMPS];
+
+      if (currentFilter === 'S' || currentFilter === 'A' || currentFilter === 'B' || currentFilter === 'C') {
+        list = list.filter(c => (c.tier || '').toUpperCase() === currentFilter);
+      } else if (currentFilter === 'NEW') {
+        list = list.filter(c => c.isNew || c.isUserSaved);
+      } else if (currentFilter === 'AUGMENT') {
+        list = list.filter(c => (c.traits || []).length > 0);
+      }
+
+      if (searchKeyword) {
+        const q = searchKeyword.toLowerCase();
+        list = list.filter(c =>
+          c.name.toLowerCase().includes(q) ||
+          (c.champions || []).some(ch => ch.toLowerCase().includes(q)) ||
+          (c.traits || []).some(t => t.toLowerCase().includes(q))
+        );
+      }
+
+      if (sortByTierAsc) {
+        const order = { S: 1, A: 2, B: 3, C: 4 };
+        list.sort((a, b) => (order[a.tier] || 9) - (order[b.tier] || 9));
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="empty-state">Không tìm thấy đội hình phù hợp. Hãy bấm <strong>Tạo đội hình</strong> để tự xây dựng đội hình mới!</div>`;
+        return;
+      }
+
+      window._renderedComps = list;
+
+      container.innerHTML = list.map((comp, idx) => {
+        const displayUnits = (Array.isArray(comp.units) && comp.units.length > 0)
+          ? comp.units.slice(0, 9).map(u => ({
+              championName: u.championName || (findChampionObjById(u.championId)?.name || ''),
+              starLevel: u.starLevel || 1,
+              isCarry: !!u.isCarry,
+              items: resolveUnitItems(u, comp)
+            }))
+          : (comp.champions || []).slice(0, 9).map(name => {
+              const isCarry = !!(comp.recommendedItems && comp.recommendedItems[name]);
+              const isReroll = (comp.playstyle || '').toLowerCase().includes('reroll');
+              return {
+                championName: name,
+                starLevel: isCarry ? (isReroll ? 3 : 2) : 2,
+                isCarry,
+                items: resolveUnitItems({ championName: name }, comp)
+              };
+            });
+
+        const champsHtml = displayUnits.map(u => {
+          const cObj = findChampionObj(u.championName);
+          const imgSrc = cObj ? (cObj.avatarUrl + ASSET_VER) : '';
+          const cost = cObj ? (cObj.cost >= 5 ? 5 : cObj.cost) : 1;
+          const stars = Math.min(3, Math.max(1, u.starLevel || 1));
+          const starsStr = '★'.repeat(stars);
+          const itemsHtml = (u.items || []).map(it =>
+            `<img class="mini-item-icon" src="${it.iconUrl}${ASSET_VER}" alt="${it.name}" title="${it.name}" loading="lazy">`
+          ).join('');
+          return `
+            <div class="comp-champ-slot">
+              <div class="mini-stars star-${stars}" title="${stars} Sao">${starsStr}</div>
+              <div class="mini-champ cost-${cost} ${u.isCarry ? 'is-carry' : ''}" title="${u.championName} (${stars}★ • ${cObj ? cObj.cost : 1} Vàng)">
+                ${imgSrc ? `<img src="${imgSrc}" alt="${u.championName}" loading="lazy">` : ''}
+              </div>
+              <div class="mini-items-row">${itemsHtml}</div>
+            </div>
+          `;
+        }).join('');
+
+        const subText = `${comp.playstyle || 'Fast 8'}${comp.traits && comp.traits.length ? ' • ' + comp.traits.join(' / ') : ''}`;
+        return `
+          <div class="comp-row">
+            <div class="comp-info">
+              <div class="tier-badge tier-${comp.tier || 'S'}">${comp.tier || 'S'}</div>
+              <div class="comp-title-wrap">
+                <h3>
+                  <span class="comp-name-text" title="${comp.name}">${comp.name}</span>
+                  ${comp.isUserSaved ? '<span class="comp-tag user-tag">Đã lưu</span>' : ''}
+                  ${comp.isNew ? '<span class="comp-tag">Meta 19.1B</span>' : ''}
+                </h3>
+                <div class="comp-sub" title="${subText}">${subText}</div>
+              </div>
+            </div>
+
+            <div class="comp-champs">${champsHtml}</div>
+
+            <button type="button" class="btn-open-builder" onclick="openCompInBuilder(${idx})">
+              <span>Mở trong Builder</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openCompInBuilder(idx) {
+      const comp = (window._renderedComps || [])[idx];
+      if (comp) {
+        localStorage.setItem('tft_open_comp', JSON.stringify(comp));
+      }
+      window.location.href = 'builder.html';
+    }
+
+    function renderChampionsCatalog() {
+      const grid = document.getElementById('home-champions-grid');
+      let list = [...allChampions];
+
+      if (currentCostFilter !== 'ALL') {
+        const costNum = parseInt(currentCostFilter, 10);
+        list = list.filter(c => costNum === 5 ? c.cost >= 5 : c.cost === costNum);
+      }
+
+      if (searchKeyword) {
+        const q = searchKeyword.toLowerCase();
+        list = list.filter(c =>
+          c.name.toLowerCase().includes(q) ||
+          (c.traits || []).some(t => (typeof t === 'string' ? t : t.name).toLowerCase().includes(q))
+        );
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy tướng phù hợp.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(c => `
+        <div class="catalog-card">
+          <img src="${c.avatarUrl}${ASSET_VER}" alt="${c.name}" style="border-color: var(--cost-${c.cost >= 5 ? 5 : c.cost});" loading="lazy">
+          <div class="name" title="${c.name}">${c.name}</div>
+          <div class="meta">${c.cost} Vàng</div>
+        </div>
+      `).join('');
+    }
+
+    function renderItemsCatalog() {
+      const grid = document.getElementById('home-items-grid');
+      let list = [...allItems];
+      if (searchKeyword) {
+        const q = searchKeyword.toLowerCase();
+        list = list.filter(it => it.name.toLowerCase().includes(q));
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy trang bị phù hợp.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(it => `
+        <div class="catalog-card" title="${it.description || ''}">
+          <img src="${it.iconUrl}${ASSET_VER}" alt="${it.name}" loading="lazy">
+          <div class="name" title="${it.name}">${it.name}</div>
+          <div class="meta">${it.category || 'Trang bị'}</div>
+        </div>
+      `).join('');
+    }
+
+    function switchHomeSection(target) {
+      document.querySelectorAll('.nav-link').forEach(b => {
+        b.classList.toggle('active', b.dataset.section === target);
+      });
+      ['comps', 'champions', 'items', 'odds', 'ml-builder'].forEach(sec => {
+        const el = document.getElementById('section-' + sec);
+        if (el) el.style.display = (sec === target) ? 'block' : 'none';
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openMLBuilderSection() {
+      switchHomeSection('ml-builder');
+      renderMLPool();
+      renderMLSelected();
+    }
+
+    function getChampTraits(c) {
+      return (c.traits || []).map(t => (typeof t === 'string' ? t : t.name)).filter(Boolean);
+    }
+
+    function showMLNotice(msg) {
+      const el = document.getElementById('ml-notice');
+      if (!el) return;
+      if (!msg) {
+        el.style.display = 'none';
+        el.textContent = '';
+      } else {
+        el.style.display = 'block';
+        el.textContent = msg;
+      }
+    }
+
+    function toggleMLChampion(name) {
+      showMLNotice('');
+      const idx = mlSelectedChampions.findIndex(c => c.name.toLowerCase() === name.toLowerCase());
+      if (idx >= 0) {
+        mlSelectedChampions.splice(idx, 1);
+      } else {
+        if (mlSelectedChampions.length >= 4) {
+          showMLNotice('Đã chọn tối đa 4 tướng! Vui lòng bỏ bớt 1 tướng trước khi chọn thêm.');
+          return;
+        }
+        const obj = findChampionObj(name);
+        if (obj) mlSelectedChampions.push(obj);
+      }
+      renderMLPool();
+      renderMLSelected();
+    }
+
+    function renderMLPool() {
+      const grid = document.getElementById('ml-pool-grid');
+      if (!grid) return;
+
+      let list = [...allChampions];
+      if (mlCostFilter !== 'ALL') {
+        const costNum = parseInt(mlCostFilter, 10);
+        list = list.filter(c => costNum === 5 ? c.cost >= 5 : c.cost === costNum);
+      }
+      if (searchKeyword) {
+        const q = searchKeyword.toLowerCase();
+        list = list.filter(c =>
+          c.name.toLowerCase().includes(q) ||
+          getChampTraits(c).some(t => t.toLowerCase().includes(q))
+        );
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy tướng phù hợp.</div>`;
+        return;
+      }
+
+      const selectedSet = new Set(mlSelectedChampions.map(c => c.name.toLowerCase()));
+      grid.innerHTML = list.map(c => {
+        const isSel = selectedSet.has(c.name.toLowerCase());
+        const costClass = c.cost >= 5 ? 5 : c.cost;
+        const safeName = c.name.replace(/'/g, "\\'");
+        return `
+          <div class="ml-champ-card ${isSel ? 'selected' : ''}" onclick="toggleMLChampion('${safeName}')" title="${c.name} (${c.cost} Vàng • ${getChampTraits(c).join(', ')})">
+            <span class="ml-check-badge">✓</span>
+            <img src="${c.avatarUrl}${ASSET_VER}" alt="${c.name}" style="border-color: var(--cost-${costClass});" loading="lazy">
+            <div class="ml-name">${c.name}</div>
+            <div class="ml-meta">${c.cost} Vàng</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderMLSelected() {
+      const slotsEl = document.getElementById('ml-selected-slots');
+      const countEl = document.getElementById('ml-selected-count');
+      const suggestBtn = document.getElementById('btn-ml-suggest');
+      if (!slotsEl) return;
+
+      const count = mlSelectedChampions.length;
+      countEl.textContent = `${count} / 4`;
+      suggestBtn.disabled = count < 3;
+
+      let html = '';
+      for (let i = 0; i < 4; i++) {
+        const c = mlSelectedChampions[i];
+        if (c) {
+          const safeName = c.name.replace(/'/g, "\\'");
+          html += `
+            <div class="ml-selected-slot filled">
+              <img src="${c.avatarUrl}${ASSET_VER}" alt="${c.name}">
+              <div class="ml-slot-info">
+                <div class="ml-slot-name" title="${c.name}">${c.name}</div>
+                <div class="ml-slot-cost">${c.cost} Vàng</div>
+              </div>
+              <button type="button" class="ml-slot-remove" onclick="toggleMLChampion('${safeName}')" title="Bỏ chọn ${c.name}">×</button>
+            </div>
+          `;
+        } else {
+          html += `
+            <div class="ml-selected-slot">
+              <span>+ Tướng ${i + 1}${i < 3 ? ' *' : ''}</span>
+            </div>
+          `;
+        }
+      }
+      slotsEl.innerHTML = html;
+    }
+
+    // =========================================================================
+    // THUẬT TOÁN TỐI ƯU HÓA ĐỘI HÌNH TFT: GREEDY + 1-SWAP LOCAL SEARCH
+    // =========================================================================
+    const RAW_CHAMPIONS_ML = [
+      [1, "Baron Nashor", 7, 1, ["One Monster Band"]],
+      [2, "Rakan", 7, 1, ["Boy Band", "Choreographer"]],
+      [3, "Smeech", 7, 1, ["Jazz", "Slayer"]],
+      [4, "Sona", 7, 1, ["Producer", "Collab"]],
+      [5, "Akali", 5, 1, ["K/DA"]],
+      [6, "Aphelios", 5, 1, ["Heartsteel"]],
+      [7, "Dr. Mundo", 5, 0, ["Record Mogul", "Manager"]],
+      [8, "Gwen", 5, 1, ["Ionic Spark", "Melodic Heart"]],
+      [9, "Janna", 5, 1, ["Gu Feng", "Windblessed", "Prodigy"]],
+      [10, "Lee Sin", 5, 1, ["Gu Feng"]],
+      [11, "Miss Fortune", 5, 0, ["8-Bit", "Hitmaker"]],
+      [12, "Mordekaiser", 5, 1, ["Pentakill"]],
+      [13, "Nidalee", 5, 0, ["Mariachi", "Choreographer"]],
+      [14, "Nunu & Willump", 5, 0, ["Disco", "Frontman"]],
+      [15, "Pyke", 5, 1, ["Rock", "Renegade"]],
+      [16, "Rell", 5, 0, ["R&B", "Beat Master"]],
+      [17, "Taliyah", 5, 1, ["Beach Pop", "Encore"]],
+      [18, "Teemo", 5, 1, ["Hyperpop", "Hype Man"]],
+      [19, "Twisted Fate", 5, 0, ["Tango", "Trickshot"]],
+      [20, "Vi", 5, 0, ["EDM", "Juggernaut"]],
+      [21, "Vladimir", 5, 1, ["Classical", "Arcanist"]],
+      [22, "Zeri", 5, 0, ["Goth", "Swiftstriker"]],
+      [23, "Ahri", 4, 0, ["K/DA", "Choreographer"]],
+      [24, "Alistar", 4, 1, ["Country"]],
+      [25, "Alune", 4, 1, ["Heartsteel", "Manager", "Prodigy"]],
+      [26, "Aurora", 4, 0, ["Ionic Spark", "Renegade"]],
+      [27, "Garen", 4, 0, ["Synthwave", "Choreographer"]],
+      [28, "Graves", 4, 0, ["Beach Pop", "Renegade"]],
+      [29, "Jhin", 4, 0, ["Classical", "Encore"]],
+      [30, "Jinx", 4, 1, ["Ionic Spark", "Hitmaker"]],
+      [31, "Kayle", 4, 1, ["Pentakill", "Swiftstriker"]],
+      [32, "Leona", 4, 0, ["K/DA", "Bodyguard", "Manager"]],
+      [33, "Locke", 4, 0, ["Rock", "Swiftstriker"]],
+      [34, "Mel", 4, 0, ["R&B", "Arcanist"]],
+      [35, "Shyvana", 4, 0, ["Ionic Spark", "Frontman"]],
+      [36, "Thresh", 4, 1, ["Classical", "Frontman"]],
+      [37, "Vayne", 4, 1, ["Rock", "Trickshot"]],
+      [38, "Wukong", 4, 1, ["Gu Feng"]],
+      [39, "Xayah", 4, 0, ["Gu Feng", "Hitmaker"]],
+      [40, "Yasuo", 4, 1, ["True Damage", "Slayer"]],
+      [41, "Yone", 4, 0, ["Heartsteel", "Slayer"]],
+      [42, "Yorick", 4, 0, ["Pentakill", "Juggernaut"]],
+      [43, "Yuumi", 4, 0, ["Illbeats", "Encore", "Collab"]],
+      [44, "Zac", 4, 1, ["Beach Pop", "Juggernaut"]],
+      [45, "Amumu", 3, 0, ["Emo"]],
+      [46, "Bard", 3, 0, ["Jazz", "Swiftstriker"]],
+      [47, "Braum", 3, 0, ["Illbeats", "Juggernaut"]],
+      [48, "Briar", 3, 0, ["Ionic Spark", "Slayer", "Collab"]],
+      [49, "Draven", 3, 0, ["Illbeats", "Trickshot"]],
+      [50, "Ekko", 3, 0, ["True Damage", "Juggernaut", "Prodigy"]],
+      [51, "Evelynn", 3, 1, ["K/DA", "Renegade"]],
+      [52, "Galio", 3, 0, ["Jazz", "Frontman"]],
+      [53, "K'Sante", 3, 0, ["Heartsteel", "Bodyguard"]],
+      [54, "Kai'Sa", 3, 0, ["K/DA", "Trickshot"]],
+      [55, "Malzahar", 3, 0, ["Composer", "Prodigy"]],
+      [56, "Senna", 3, 0, ["True Damage", "Hitmaker"]],
+      [57, "Swain", 3, 0, ["Rock", "Arcanist", "Frontman"]],
+      [58, "Syndra", 3, 0, ["Beach Pop", "Choreographer"]],
+      [59, "Tibbers", 3, 1, ["Ionic Spark", "Bodyguard"]],
+      [60, "Viego", 3, 0, ["Pentakill", "Choreographer", "Slayer"]],
+      [61, "Annie", 2, 0, ["Ionic Spark", "Arcanist", "Juggernaut"]],
+      [62, "Ashe", 2, 1, ["Beach Pop", "Swiftstriker"]],
+      [63, "Camille", 2, 0, ["Rock", "Slayer"]],
+      [64, "Ezreal", 2, 0, ["Heartsteel", "Encore"]],
+      [65, "Gragas", 2, 0, ["K/DA", "Juggernaut", "Collab"]],
+      [66, "Illaoi", 2, 0, ["Illbeats", "Frontman"]],
+      [67, "Jax", 2, 0, ["EDM", "Bodyguard", "Swiftstriker"]],
+      [68, "Karthus", 2, 0, ["Pentakill", "Arcanist", "Collab"]],
+      [69, "Lucian", 2, 0, ["Jazz", "Hitmaker", "Encore"]],
+      [70, "Lulu", 2, 1, ["Hyperpop", "Choreographer"]],
+      [71, "Lux", 2, 0, ["Ionic Spark", "Prodigy"]],
+      [72, "Nasus", 2, 0, ["Classical", "Bodyguard"]],
+      [73, "Qiyana", 2, 0, ["True Damage", "Renegade"]],
+      [74, "Renata Glasc", 2, 0, ["Classical", "Choreographer"]],
+      [75, "Renekton", 2, 0, ["Beach Pop", "Frontman"]],
+      [76, "Samira", 2, 1, ["Classical", "Renegade", "Trickshot"]],
+      [77, "Seraphine", 2, 1, ["Indie"]],
+      [78, "Tristana", 2, 1, ["Hyperpop", "Hitmaker"]],
+      [79, "Elise", 1, 0, ["Ionic Spark", "Frontman"]],
+      [80, "Gnar", 1, 0, ["Pentakill", "Trickshot"]],
+      [81, "Katarina", 1, 0, ["Classical", "Slayer"]],
+      [82, "Kayn", 1, 0, ["Heartsteel", "Slayer"]],
+      [83, "Kennen", 1, 0, ["True Damage", "Bodyguard"]],
+      [84, "Kobuko", 1, 1, ["Hyperpop", "Frontman"]],
+      [85, "Lillia", 1, 0, ["K/DA", "Bodyguard"]],
+      [86, "Neeko", 1, 0, ["K/DA", "Encore", "Prodigy"]],
+      [87, "Olaf", 1, 0, ["Pentakill", "Rock", "Juggernaut"]],
+      [88, "Sett", 1, 0, ["Heartsteel", "Frontman", "Collab"]],
+      [89, "Taric", 1, 0, ["Beach Pop", "Juggernaut"]],
+      [90, "Varus", 1, 0, ["Rock", "Encore"]],
+      [91, "Yunara", 1, 0, ["Ionic Spark", "Swiftstriker"]],
+      [92, "Ziggs", 1, 0, ["Hyperpop", "Arcanist", "Swiftstriker"]],
+      [93, "Zoe", 1, 0, ["Beach Pop", "Arcanist"]]
+    ];
+
+    const TRAIT_SPECS_ML = {
+      // 13 Hệ chung
+      "Arcanist": [2, 0], "Bodyguard": [2, 0], "Choreographer": [2, 0],
+      "Encore": [2, 0], "Frontman": [2, 0], "Hitmaker": [2, 0],
+      "Juggernaut": [2, 0], "Manager": [2, 0], "Prodigy": [2, 0],
+      "Renegade": [2, 0], "Slayer": [2, 0], "Swiftstriker": [2, 0],
+      "Trickshot": [2, 0],
+      // 15 Tộc/Hệ chung
+      "Beach Pop": [3, 0], "Classical": [2, 0], "Collab": [2, 0],
+      "EDM": [2, 0], "Gu Feng": [2, 0], "Heartsteel": [1, 0],
+      "Hyperpop": [2, 0], "Illbeats": [2, 0], "Ionic Spark": [3, 0],
+      "Jazz": [2, 0], "K/DA": [3, 0], "Pentakill": [3, 0],
+      "R&B": [1, 0], "Rock": [3, 0], "True Damage": [3, 0],
+      // 18 Tộc/Hệ độc nhất (Loại trừ khỏi điểm kích hoạt chung)
+      "8-Bit": [1, 1], "Beat Master": [1, 1], "Boy Band": [1, 1],
+      "Composer": [1, 1], "Country": [1, 1], "Disco": [1, 1],
+      "Emo": [1, 1], "Goth": [1, 1], "Hype Man": [1, 1],
+      "Indie": [1, 1], "Mariachi": [1, 1], "Melodic Heart": [1, 1],
+      "One Monster Band": [1, 1], "Producer": [1, 1], "Record Mogul": [1, 1],
+      "Synthwave": [1, 1], "Tango": [1, 1], "Windblessed": [1, 1]
+    };
+
+    class TFTTeamOptimizer {
+      constructor() {
+        this.champions = RAW_CHAMPIONS_ML.map(([id, name, cost, is_locked, traits]) => ({
+          id, name, cost, is_locked, traits
+        }));
+        this.lockedIds = new Set(this.champions.filter(c => c.is_locked === 1).map(c => c.id));
+        this.traitMinReq = {};
+        this.uniqueTraits = new Set();
+        Object.entries(TRAIT_SPECS_ML).forEach(([k, [minReq, isUnique]]) => {
+          this.traitMinReq[k] = minReq;
+          if (isUnique === 1) this.uniqueTraits.add(k);
+        });
+      }
+
+      evaluate(team, softLockPenalty = 1500, minActiveTraits = 9) {
+        const traitCounts = {};
+        let totalCost = 0;
+        let lockedCount = 0;
+
+        for (const champ of team) {
+          totalCost += champ.cost;
+          if (this.lockedIds.has(champ.id)) {
+            lockedCount += 1;
+          }
+          for (const t of champ.traits) {
+            if (this.uniqueTraits.has(t)) continue;
+            traitCounts[t] = (traitCounts[t] || 0) + 1;
+          }
+        }
+
+        const activeList = [];
+        for (const [t, count] of Object.entries(traitCounts)) {
+          const req = this.traitMinReq[t] ?? 99;
+          if (count >= req) {
+            activeList.push([t, count, req]);
+          }
+        }
+        const activeCount = activeList.length;
+        // Ràng buộc mới: phải có tối thiểu minActiveTraits (9) tộc/hệ được kích hoạt
+        const minTraitPenalty = activeCount < minActiveTraits ? (minActiveTraits - activeCount) * 5000 : 0;
+        const score = (activeCount * 1000) - totalCost - (lockedCount * softLockPenalty) - minTraitPenalty;
+        return { score, activeCount, totalCost, lockedCount, activeList, meetsMinTraits: activeCount >= minActiveTraits };
+      }
+
+      solve(maxSlots = 9, fixedChamps = [], strictLock = false, softLockPenalty = 1500, minActiveTraits = 9, excludedIds = new Set()) {
+        const tStart = performance.now();
+        const fixedIdSet = new Set(fixedChamps.map(c => c.id));
+        const pool = this.champions.filter(c => {
+          if (strictLock && this.lockedIds.has(c.id)) return false;
+          if (!fixedIdSet.has(c.id) && excludedIds.has(c.id)) return false;
+          return true;
+        });
+
+        const fixedCount = fixedChamps.length;
+        let team = [...fixedChamps];
+        const usedIds = new Set(team.map(c => c.id));
+
+        // Pha 1: Greedy Construction
+        const slotsToFill = Math.max(0, maxSlots - fixedCount);
+        for (let step = 0; step < slotsToFill; step++) {
+          let bestCand = null;
+          let bestHeuristic = -1e9;
+          const curActive = this.evaluate(team, softLockPenalty, minActiveTraits).activeCount;
+          const curCounts = {};
+          for (const c of team) {
+            for (const t of c.traits) {
+              if (!this.uniqueTraits.has(t)) {
+                curCounts[t] = (curCounts[t] || 0) + 1;
+              }
+            }
+          }
+
+          for (const cand of pool) {
+            if (usedIds.has(cand.id)) continue;
+            const newActive = this.evaluate([...team, cand], softLockPenalty, minActiveTraits).activeCount;
+            const deltaActive = newActive - curActive;
+            let synergyProgress = 0;
+            for (const t of cand.traits) {
+              if (!this.uniqueTraits.has(t)) {
+                const cur = curCounts[t] || 0;
+                const req = this.traitMinReq[t] ?? 99;
+                if (cur > 0 && cur < req) synergyProgress += 1;
+              }
+            }
+            const lockPen = this.lockedIds.has(cand.id) ? 15.0 : 0.0;
+            const heuristic = (deltaActive * 10 + synergyProgress + 0.1 - lockPen) / cand.cost;
+            if (heuristic > bestHeuristic) {
+              bestHeuristic = heuristic;
+              bestCand = cand;
+            }
+          }
+
+          if (bestCand) {
+            team.push(bestCand);
+            usedIds.add(bestCand.id);
+          }
+        }
+
+        // Pha 2: 1-Swap Local Search
+        let bestScore = this.evaluate(team, softLockPenalty, minActiveTraits).score;
+        while (true) {
+          let improved = false;
+          for (let i = fixedCount; i < team.length; i++) {
+            for (const cand of pool) {
+              if (usedIds.has(cand.id)) continue;
+              const newTeam = [...team.slice(0, i), cand, ...team.slice(i + 1)];
+              const newScore = this.evaluate(newTeam, softLockPenalty, minActiveTraits).score;
+              if (newScore > bestScore) {
+                usedIds.delete(team[i].id);
+                usedIds.add(cand.id);
+                team = newTeam;
+                bestScore = newScore;
+                improved = true;
+                break;
+              }
+            }
+            if (improved) break;
+          }
+          if (!improved) break;
+        }
+
+        let finalEval = this.evaluate(team, softLockPenalty, minActiveTraits);
+
+        // Nếu chưa đạt tối thiểu 9 tộc/hệ kích hoạt, thử nới lỏng phạt tướng khóa để tối đa hóa số hệ
+        if (!finalEval.meetsMinTraits && !strictLock && softLockPenalty > 0) {
+          let relaxedTeam = [...team];
+          const relaxedUsed = new Set(relaxedTeam.map(c => c.id));
+          let relaxedScore = this.evaluate(relaxedTeam, 0, minActiveTraits).score;
+          while (true) {
+            let improved = false;
+            for (let i = fixedCount; i < relaxedTeam.length; i++) {
+              for (const cand of pool) {
+                if (relaxedUsed.has(cand.id)) continue;
+                const newTeam = [...relaxedTeam.slice(0, i), cand, ...relaxedTeam.slice(i + 1)];
+                const newScore = this.evaluate(newTeam, 0, minActiveTraits).score;
+                if (newScore > relaxedScore) {
+                  relaxedUsed.delete(relaxedTeam[i].id);
+                  relaxedUsed.add(cand.id);
+                  relaxedTeam = newTeam;
+                  relaxedScore = newScore;
+                  improved = true;
+                  break;
+                }
+              }
+              if (improved) break;
+            }
+            if (!improved) break;
+          }
+          const relaxedEval = this.evaluate(relaxedTeam, 0, minActiveTraits);
+          if (relaxedEval.activeCount > finalEval.activeCount) {
+            team = relaxedTeam;
+            finalEval = relaxedEval;
+          }
+        }
+
+        const elapsedMs = Math.round((performance.now() - tStart) * 100) / 100;
+        return {
+          fixedNames: fixedChamps.map(c => c.name),
+          team,
+          activeSharedTraits: finalEval.activeCount,
+          meetsMinTraits: finalEval.meetsMinTraits,
+          minActiveTraits,
+          totalCost: finalEval.totalCost,
+          lockedUsed: finalEval.lockedCount,
+          traitDetails: finalEval.activeList.sort((a, b) => a[0].localeCompare(b[0])),
+          timeMs: elapsedMs
+        };
+      }
+    }
+
+    function pickBestItemsForChampion(c) {
+      const traits = (c.traits || []).join(' ').toLowerCase();
+      if (traits.includes('arcanist') || traits.includes('prodigy') || traits.includes('hyperpop')) {
+        return ['blue_blessing.png', 'glamorous_gauntlet.png', 'rabadons_ascended_deathcap.png'];
+      }
+      if (traits.includes('bodyguard') || traits.includes('juggernaut') || traits.includes('frontman')) {
+        return ['warmogs_pride.png', 'dvarapala_stoneplate.png', 'dragons_will.png'];
+      }
+      if (traits.includes('trickshot') || traits.includes('hitmaker') || traits.includes('swiftstriker')) {
+        return ['guinsoos_reckoning.png', 'eternal_whisper.png', 'zenith_edge.png'];
+      }
+      return ['blessed_bloodthirster.png', 'titans_vow.png', 'zenith_edge.png'];
+    }
+
+    function formatMLResultComp(res, fixedSet, labelSuffix, idxTag) {
+      const sortedByCost = [...res.team].sort((a, b) => b.cost - a.cost);
+      const mainCarry = sortedByCost[0];
+      const mainTank = res.team.find(c =>
+        c.traits.some(t => /Bodyguard|Juggernaut|Frontman/i.test(t))
+      ) || sortedByCost[1];
+
+      const recItems = {};
+      if (mainCarry) recItems[mainCarry.name] = pickBestItemsForChampion(mainCarry);
+      if (mainTank && mainTank.name !== (mainCarry && mainCarry.name)) {
+        recItems[mainTank.name] = ['warmogs_pride.png', 'dvarapala_stoneplate.png', 'sunlight_cape.png'];
+      }
+
+      const activeTraitsStr = res.traitDetails.map(([t, cnt, req]) => `${t} (${cnt}/${req})`).join(', ');
+      const topTraits = res.traitDetails.slice(0, 3).map(([t]) => t);
+      const avgCost = res.team.reduce((s, c) => s + c.cost, 0) / res.team.length;
+      const playstyle = avgCost < 2.3 ? 'Reroll 3 Sao' : (res.team.length >= 9 ? 'Fast 9' : 'Fast 8');
+      const tier = res.activeSharedTraits >= 9 ? 'S' : 'A';
+
+      return {
+        res,
+        fixedSet,
+        recItems,
+        activeTraitsStr,
+        labelSuffix,
+        compObj: {
+          id: `ml-${idxTag}-${Date.now()}`,
+          name: `ML #${idxTag + 1}: ${labelSuffix} (${res.activeSharedTraits} Hệ)`,
+          tier,
+          playstyle,
+          isNew: true,
+          traits: topTraits,
+          champions: res.team.map(c => c.name),
+          recommendedItems: recItems
+        }
+      };
+    }
+
+    function runMLRecommendation() {
+      const resultsEl = document.getElementById('ml-results-section');
+      if (mlSelectedChampions.length < 3) {
+        showMLNotice('Vui lòng chọn tối thiểu 3 tướng để chạy mô hình gợi ý!');
+        return;
+      }
+      showMLNotice('');
+
+      const maxSlots = parseInt(document.getElementById('ml-max-slots').value || '9', 10);
+      const minActiveTraits = 9;
+      const optimizer = new TFTTeamOptimizer();
+      const champByName = new Map(optimizer.champions.map(c => [c.name.toLowerCase(), c]));
+      const fixedChamps = mlSelectedChampions
+        .map(sel => champByName.get(sel.name.toLowerCase()))
+        .filter(Boolean);
+
+      const fixedSet = new Set(fixedChamps.map(c => c.name.toLowerCase()));
+
+      // Đội hình 1: Tối ưu chuẩn (Ưu tiên mở khóa, tối đa hệ, tối thiểu vàng)
+      const res1 = optimizer.solve(maxSlots, fixedChamps, false, 1500, minActiveTraits, new Set());
+
+      // Đội hình 2: Biến thể 2 (Loại 2 tướng gợi ý đầu tiên của ĐH 1 để tìm nhánh synergy khác)
+      const nonFixed1 = res1.team.filter(c => !fixedSet.has(c.name.toLowerCase()));
+      const excl2 = new Set(nonFixed1.slice(0, 2).map(c => c.id));
+      const res2 = optimizer.solve(maxSlots, fixedChamps, false, 1500, minActiveTraits, excl2);
+
+      // Đội hình 3: Biến thể 3 (Loại 2 tướng gợi ý cuối của ĐH 1 + ĐH 2 để tìm phương án thứ 3)
+      const nonFixed2 = res2.team.filter(c => !fixedSet.has(c.name.toLowerCase()));
+      const excl3 = new Set([
+        ...nonFixed1.slice(-2).map(c => c.id),
+        ...nonFixed2.slice(0, 1).map(c => c.id)
+      ]);
+      const res3 = optimizer.solve(maxSlots, fixedChamps, false, 800, minActiveTraits, excl3);
+
+      const variants = [
+        formatMLResultComp(res1, fixedSet, 'Tối Ưu Chuẩn', 0),
+        formatMLResultComp(res2, fixedSet, 'Biến Thể 2', 1),
+        formatMLResultComp(res3, fixedSet, 'Biến Thể 3', 2),
+      ];
+
+      window._mlRenderedComps = variants.map(v => v.compObj);
+
+      resultsEl.innerHTML = variants.map((v, idx) => {
+        const { res, compObj, recItems, activeTraitsStr, labelSuffix } = v;
+        const constraintBadge = res.meetsMinTraits
+          ? `<span style="background:rgba(45,212,191,0.16);border:1px solid rgba(45,212,191,0.4);color:#2dd4bf;padding:2px 8px;border-radius:6px;font-size:11.5px;font-weight:700;">✓ Đạt ràng buộc ≥ 9 hệ</span>`
+          : `<span style="background:rgba(245,158,11,0.16);border:1px solid rgba(245,158,11,0.4);color:#fbbf24;padding:2px 8px;border-radius:6px;font-size:11.5px;font-weight:700;">⚠ Mới đạt ${res.activeSharedTraits}/9 hệ</span>`;
+
+        const champsHtml = res.team.map(c => {
+          const cObj = findChampionObj(c.name);
+          const imgSrc = cObj ? (cObj.avatarUrl + ASSET_VER) : '';
+          const costClass = c.cost >= 5 ? 5 : c.cost;
+          const isFixed = fixedSet.has(c.name.toLowerCase());
+          const isCarry = !!(recItems[c.name]);
+          const stars = isCarry ? (compObj.playstyle.includes('Reroll') ? 3 : 2) : 2;
+          const items = resolveUnitItems({ championName: c.name }, compObj);
+          const itemsHtml = items.map(it =>
+            `<img class="mini-item-icon" src="${it.iconUrl}${ASSET_VER}" alt="${it.name}" title="${it.name}" loading="lazy">`
+          ).join('');
+          return `
+            <div class="comp-champ-slot">
+              <div class="mini-stars star-${stars}" title="${stars} Sao">${'★'.repeat(stars)}</div>
+              <div class="mini-champ cost-${costClass} ${isCarry || isFixed ? 'is-carry' : ''}" title="${c.name} (${c.cost} Vàng • ${isFixed ? 'Bắt buộc' : 'Gợi ý'} • ${c.is_locked ? 'Khóa' : 'Mở'})">
+                ${imgSrc ? `<img src="${imgSrc}" alt="${c.name}" loading="lazy">` : ''}
+              </div>
+              <div class="mini-items-row">${itemsHtml}</div>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div style="margin-top:${idx > 0 ? '6px' : '0'};font-size:12.5px;color:#cbd5e1;background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.28);border-radius:8px;padding:9px 14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <strong style="color:#f0c44d;">Đội hình #${idx + 1} • ${labelSuffix} (${maxSlots} Slot):</strong>
+              <span>${res.activeSharedTraits} hệ chung</span> •
+              <span>${res.totalCost} vàng</span> •
+              <span>${res.lockedUsed} tướng khóa</span> •
+              <span style="color:#2dd4bf;">${res.timeMs} ms</span>
+              ${constraintBadge}
+            </div>
+            <div style="color:#94a3b8;font-size:12px;">
+              <strong style="color:#e2e8f0;">Hệ kích hoạt:</strong> ${activeTraitsStr || 'Chưa đạt mốc'}
+            </div>
+          </div>
+          <div class="comp-row">
+            <div class="comp-info">
+              <div class="tier-badge tier-${compObj.tier}">${compObj.tier}</div>
+              <div class="comp-title-wrap">
+                <h3>
+                  <span class="comp-name-text" title="${compObj.name}">${compObj.name}</span>
+                  <span class="comp-tag">Greedy + 1-Swap</span>
+                </h3>
+                <div class="comp-sub" title="${activeTraitsStr}">${compObj.playstyle} • ${res.totalCost} vàng • ${res.activeSharedTraits} hệ chung</div>
+              </div>
+            </div>
+
+            <div class="comp-champs">${champsHtml}</div>
+
+            <button type="button" class="btn-open-builder" onclick="openMLCompInBuilder(${idx})">
+              <span>Mở trong Builder</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openMLCompInBuilder(idx) {
+      const comp = (window._mlRenderedComps || [])[idx];
+      if (comp) {
+        localStorage.setItem('tft_open_comp', JSON.stringify(comp));
+      }
+      window.location.href = 'builder.html';
+    }
+
+    document.querySelectorAll('.nav-link[data-section]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        switchHomeSection(btn.dataset.section);
+      });
+    });
+
+    document.querySelectorAll('.filter-tab[data-ml-cost]').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.filter-tab[data-ml-cost]').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        mlCostFilter = tab.dataset.mlCost;
+        renderMLPool();
+      });
+    });
+
+    document.getElementById('btn-ml-clear').addEventListener('click', () => {
+      mlSelectedChampions = [];
+      showMLNotice('');
+      document.getElementById('ml-results-section').innerHTML = '';
+      renderMLPool();
+      renderMLSelected();
+    });
+
+    document.getElementById('btn-ml-suggest').addEventListener('click', runMLRecommendation);
+
+    document.querySelectorAll('.filter-tab[data-filter]').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.filter-tab[data-filter]').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        currentFilter = tab.dataset.filter;
+        renderComps();
+      });
+    });
+
+    document.querySelectorAll('.filter-tab[data-cost-filter]').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.filter-tab[data-cost-filter]').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        currentCostFilter = tab.dataset.costFilter;
+        renderChampionsCatalog();
+      });
+    });
+
+    document.getElementById('btn-sort-tier').addEventListener('click', (e) => {
+      sortByTierAsc = !sortByTierAsc;
+      e.currentTarget.classList.toggle('active', sortByTierAsc);
+      renderComps();
+    });
+
+    document.getElementById('home-search').addEventListener('input', (e) => {
+      searchKeyword = e.target.value.trim();
+      renderComps();
+      renderChampionsCatalog();
+      renderItemsCatalog();
+      renderMLPool();
+      renderMLSelected();
+    });
+
+    loadHomeData();
+  </script>
+</body>
+</html>

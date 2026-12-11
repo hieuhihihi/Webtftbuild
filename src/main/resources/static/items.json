@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "name": "Vuốt Bẫy Ánh Sáng (Banshee's Silence)",
+    "englishName": "Banshee's Silence",
+    "vietnameseName": "Vuốt Bẫy Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/banshees_silence.png",
+    "description": "Cho cả đội khiên chặn kỹ năng đầu tiên của kẻ địch, +250 Máu."
+  },
+  {
+    "id": 2,
+    "name": "Huyết Kiếm Ánh Sáng (Blessed Bloodthirster)",
+    "englishName": "Blessed Bloodthirster",
+    "vietnameseName": "Huyết Kiếm Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/blessed_bloodthirster.png",
+    "description": "40% Hút Máu Toàn Phần, khi xuống dưới 40% máu nhận lá chắn 40% máu tối đa."
+  },
+  {
+    "id": 3,
+    "name": "Bùa Xanh Ánh Sáng (Blue Blessing)",
+    "englishName": "Blue Blessing",
+    "vietnameseName": "Bùa Xanh Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/blue_blessing.png",
+    "description": "Giảm 10 Năng Lượng tối đa, hồi 20 Năng Lượng và tăng 25% sát thương sau khi tung chiêu."
+  },
+  {
+    "id": 4,
+    "name": "Áo Choàng Bóng Đêm Ánh Sáng (Brink of Dawn)",
+    "englishName": "Brink of Dawn",
+    "vietnameseName": "Áo Choàng Bóng Đêm Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/brink_of_dawn.png",
+    "description": "Khi xuống dưới 60% máu, tàng hình và miễn nhiễm khống chế, tăng 50% Tốc Độ Đánh."
+  },
+  {
+    "id": 5,
+    "name": "Chén Sức Mạnh Ánh Sáng (Chalice of Charity)",
+    "englishName": "Chalice of Charity",
+    "vietnameseName": "Chén Sức Mạnh Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/chalice_of_charity.png",
+    "description": "Tăng 45 SMPT và 10% Hút Máu cho chủ sở hữu và 2 đồng minh bên cạnh."
+  },
+  {
+    "id": 6,
+    "name": "Nỏ Sét Ánh Sáng (Covalent Spark)",
+    "englishName": "Covalent Spark",
+    "vietnameseName": "Nỏ Sét Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/covalent_spark.png",
+    "description": "Giảm 50% Kháng Phép kẻ địch trong 3 ô, giật sét bằng 250% năng lượng khi địch dùng chiêu."
+  },
+  {
+    "id": 7,
+    "name": "Diệt Khổng Lồ Ánh Sáng (Demon Slayer)",
+    "englishName": "Demon Slayer",
+    "vietnameseName": "Diệt Khổng Lồ Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/demon_slayer.png",
+    "description": "Tăng 50% SMCK & SMPT, gây thêm 60% sát thương lên kẻ địch máu lớn (>1600)."
+  },
+  {
+    "id": 8,
+    "name": "Vuốt Rồng Ánh Sáng (Dragon's Will)",
+    "englishName": "Dragon's Will",
+    "vietnameseName": "Vuốt Rồng Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/dragons_will.png",
+    "description": "Tăng 115 Kháng Phép, hồi 10% máu tối đa mỗi 1.5 giây."
+  },
+  {
+    "id": 9,
+    "name": "Thú Tượng Thạch Giáp Ánh Sáng (Dvarapala Stoneplate)",
+    "englishName": "Dvarapala Stoneplate",
+    "vietnameseName": "Thú Tượng Thạch Giáp Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/dvarapala_stoneplate.png",
+    "description": "+25 Giáp & Kháng Phép mỗi kẻ địch nhắm vào, hồi 2% máu tối đa."
+  },
+  {
+    "id": 10,
+    "name": "Cung Xanh Ánh Sáng (Eternal Whisper)",
+    "englishName": "Eternal Whisper",
+    "vietnameseName": "Cung Xanh Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/eternal_whisper.png",
+    "description": "Đòn đánh chí mạng giảm 50% Giáp mục tiêu và tăng 35% SMCK."
+  },
+  {
+    "id": 11,
+    "name": "Bàn Tay Công Lý Ánh Sáng (Fist of Fairness)",
+    "englishName": "Fist of Fairness",
+    "vietnameseName": "Bàn Tay Công Lý Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/fist_of_fairness.png",
+    "description": "+50% SMCK/SMPT và +30% Hút Máu Toàn Phần."
+  },
+  {
+    "id": 12,
+    "name": "Tim Băng Ánh Sáng (Frozen Heart Of Gold)",
+    "englishName": "Frozen Heart Of Gold",
+    "vietnameseName": "Tim Băng Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/frozen_heart_of_gold.png",
+    "description": "Giảm 50% Tốc Độ Đánh của kẻ địch trong vòng 2 ô."
+  },
+  {
+    "id": 13,
+    "name": "Găng Bảo Thạch Ánh Sáng (Glamorous Gauntlet)",
+    "englishName": "Glamorous Gauntlet",
+    "vietnameseName": "Găng Bảo Thạch Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/glamorous_gauntlet.png",
+    "description": "Kỹ năng có thể chí mạng, +55 SMPT và +75% Tỉ Lệ Chí Mạng."
+  },
+  {
+    "id": 14,
+    "name": "Cuồng Đao Guinsoo Ánh Sáng (Guinsoo's Reckoning)",
+    "englishName": "Guinsoo's Reckoning",
+    "vietnameseName": "Cuồng Đao Guinsoo Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/guinsoos_reckoning.png",
+    "description": "Mỗi đòn đánh tăng 10% Tốc Độ Đánh cộng dồn vô hạn."
+  },
+  {
+    "id": 15,
+    "name": "Kiếm Súng Hextech Ánh Sáng (Hextech Lifeblade)",
+    "englishName": "Hextech Lifeblade",
+    "vietnameseName": "Kiếm Súng Hextech Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/hextech_lifeblade.png",
+    "description": "35% Hút Máu Toàn Phần cho bản thân và đồng minh thấp máu nhất."
+  },
+  {
+    "id": 16,
+    "name": "Dây Chuyền Solari Ánh Sáng (Locket of Targon Prime)",
+    "englishName": "Locket of Targon Prime",
+    "vietnameseName": "Dây Chuyền Solari Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/locket_of_targon_prime.png",
+    "description": "Tạo lá chắn 600 Máu cho chủ sở hữu và đồng minh cùng hàng trong 60 giây."
+  },
+  {
+    "id": 17,
+    "name": "Kiếm Tử Thần Ánh Sáng (Luminous Deathblade)",
+    "englishName": "Luminous Deathblade",
+    "vietnameseName": "Kiếm Tử Thần Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/luminous_deathblade.png",
+    "description": "Tăng 105% Sát Thương Vật Lý."
+  },
+  {
+    "id": 18,
+    "name": "Phong Kiếm Ánh Sáng (Mistral)",
+    "englishName": "Mistral",
+    "vietnameseName": "Phong Kiếm Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/mistral.png",
+    "description": "Lốc 1 kẻ địch đối diện trong 8 giây, tăng 20% Tốc Độ Đánh cho cả đội."
+  },
+  {
+    "id": 19,
+    "name": "Quỷ Thư Morello Ánh Sáng (More More-ellonomicon)",
+    "englishName": "More More-ellonomicon",
+    "vietnameseName": "Quỷ Thư Morello Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/more_more_ellonomicon.png",
+    "description": "Thiêu đốt 3% máu tối đa mỗi giây và gây 33% Vết Thương Sâu trong 30 giây."
+  },
+  {
+    "id": 20,
+    "name": "Khăn Giải Thuật Ánh Sáng (Quickestsilver)",
+    "englishName": "Quickestsilver",
+    "vietnameseName": "Khăn Giải Thuật Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/quickestsilver.png",
+    "description": "Miễn nhiễm khống chế trong 30 giây và tăng 50% Tốc Độ Đánh."
+  },
+  {
+    "id": 21,
+    "name": "Mũ Phù Thủy Rabadon Ánh Sáng (Rabadon's Ascended Deathcap)",
+    "englishName": "Rabadon's Ascended Deathcap",
+    "vietnameseName": "Mũ Phù Thủy Rabadon Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/rabadons_ascended_deathcap.png",
+    "description": "Tăng 110 Sức Mạnh Phép Thuật."
+  },
+  {
+    "id": 22,
+    "name": "Dây Chuyền Chuộc Tội Ánh Sáng (Radiant Redemption)",
+    "englishName": "Radiant Redemption",
+    "vietnameseName": "Dây Chuyền Chuộc Tội Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/radiant_redemption.png",
+    "description": "Hồi 25% máu đã mất cho đồng minh xung quanh mỗi 5 giây, giảm 25% sát thương diện rộng."
+  },
+  {
+    "id": 23,
+    "name": "Đại Bác Liên Thanh Ánh Sáng (Rapid Lightcannon)",
+    "englishName": "Rapid Lightcannon",
+    "vietnameseName": "Đại Bác Liên Thanh Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/rapid_lightcannon.png",
+    "description": "Tăng 100% Tốc Độ Đánh và +2 Tầm Đánh."
+  },
+  {
+    "id": 24,
+    "name": "Găng Đạo Tặc Ánh Sáng (Rascal's Gloves)",
+    "englishName": "Rascal's Gloves",
+    "vietnameseName": "Găng Đạo Tặc Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/rascals_gloves.png",
+    "description": "Mỗi vòng đấu nhận 2 Trang Bị Ánh Sáng ngẫu nhiên cực mạnh."
+  },
+  {
+    "id": 25,
+    "name": "Giáp Gai Ánh Sáng (Rosethorn Vest)",
+    "englishName": "Rosethorn Vest",
+    "vietnameseName": "Giáp Gai Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/rosethorn_vest.png",
+    "description": "+120 Giáp, giảm 70% sát thương chí mạng phải nhận và phản lại 200 sát thương phép."
+  },
+  {
+    "id": 26,
+    "name": "Cuồng Cung Runaan Ánh Sáng (Runaan's Tempest)",
+    "englishName": "Runaan's Tempest",
+    "vietnameseName": "Cuồng Cung Runaan Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/runaans_tempest.png",
+    "description": "Bắn thêm tia phụ gây 110% sát thương vật lý."
+  },
+  {
+    "id": 27,
+    "name": "Áo Choàng Tĩnh Lặng Ánh Sáng (Shroud of Reverance)",
+    "englishName": "Shroud of Reverance",
+    "vietnameseName": "Áo Choàng Tĩnh Lặng Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/shroud_of_reverance.png",
+    "description": "Bắn tia năng lượng tăng 50% năng lượng dùng chiêu của kẻ địch."
+  },
+  {
+    "id": 28,
+    "name": "Ngọn Giáo Shojin Ánh Sáng (Spear of Hirana)",
+    "englishName": "Spear of Hirana",
+    "vietnameseName": "Ngọn Giáo Shojin Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/spear_of_hirana.png",
+    "description": "Đòn đánh hồi thêm 10 Năng Lượng và tăng 45 SMPT."
+  },
+  {
+    "id": 29,
+    "name": "Dao Điện Statikk Ánh Sáng (Statikk Favor)",
+    "englishName": "Statikk Favor",
+    "vietnameseName": "Dao Điện Statikk Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/statikk_favor.png",
+    "description": "Đòn đánh thứ 3 giật sét qua 8 mục tiêu, giảm 50% Kháng Phép."
+  },
+  {
+    "id": 30,
+    "name": "Áo Choàng Lửa Ánh Sáng (Sunlight Cape)",
+    "englishName": "Sunlight Cape",
+    "vietnameseName": "Áo Choàng Lửa Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/sunlight_cape.png",
+    "description": "Thiêu đốt kẻ địch trong 3 ô gây 2% máu tối đa mỗi giây, hồi 60 máu mỗi 2 giây."
+  },
+  {
+    "id": 31,
+    "name": "Quyền Năng Khổng Lồ Ánh Sáng (Titan's Vow)",
+    "englishName": "Titan's Vow",
+    "vietnameseName": "Quyền Năng Khổng Lồ Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/titans_vow.png",
+    "description": "+3% SMCK & +3 SMPT mỗi stack (tối đa 25), đủ stack nhận 50 Giáp & Kháng Phép."
+  },
+  {
+    "id": 32,
+    "name": "Quyền Trượng Thiên Thần Ánh Sáng (Urf-Angel's Staff)",
+    "englishName": "Urf-Angel's Staff",
+    "vietnameseName": "Quyền Trượng Thiên Thần Ánh Sáng",
+    "category": "magic",
+    "iconUrl": "images/items/urf_angels_staff.png",
+    "description": "Mỗi 4 giây tăng 35 Sức Mạnh Phép Thuật."
+  },
+  {
+    "id": 33,
+    "name": "Giáp Máu Warmog Ánh Sáng (Warmog's Pride)",
+    "englishName": "Warmog's Pride",
+    "vietnameseName": "Giáp Máu Warmog Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/warmogs_pride.png",
+    "description": "Tăng 1300 Máu tối đa và hồi 1% Máu mỗi giây."
+  },
+  {
+    "id": 34,
+    "name": "Tụ Khí Zeke Ánh Sáng (Zeke's Harmony)",
+    "englishName": "Zeke's Harmony",
+    "vietnameseName": "Tụ Khí Zeke Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/zekes_harmony.png",
+    "description": "Tăng 50% Tốc Độ Đánh và 10% Hút Máu cho chủ sở hữu và 2 đồng minh bên cạnh."
+  },
+  {
+    "id": 35,
+    "name": "Vô Cực Kiếm Ánh Sáng (Zenith Edge)",
+    "englishName": "Zenith Edge",
+    "vietnameseName": "Vô Cực Kiếm Ánh Sáng",
+    "category": "attack",
+    "iconUrl": "images/items/zenith_edge.png",
+    "description": "Tăng 65% Sát Thương Vật Lý và 75% Tỉ Lệ Chí Mạng."
+  },
+  {
+    "id": 36,
+    "name": "Thông Đạo Zz'Rot Ánh Sáng (Zz'Rot's Invitation)",
+    "englishName": "Zz'Rot's Invitation",
+    "vietnameseName": "Thông Đạo Zz'Rot Ánh Sáng",
+    "category": "defense",
+    "iconUrl": "images/items/zzrots_invitation.png",
+    "description": "Khi chết triệu hồi Bọ Hư Không Ánh Sáng cực khỏe khiêu khích kẻ địch."
+  }
+]

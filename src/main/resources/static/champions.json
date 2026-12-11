@@ -1,0 +1,1035 @@
+[
+  {
+    "id": 1,
+    "name": "Baron Nashor",
+    "cost": 7,
+    "traits": [
+      "One Monster Band"
+    ],
+    "avatarUrl": "images/champions/baron_nashor.png",
+    "cardUrl": "images/champions/baron_nashor_card.png"
+  },
+  {
+    "id": 2,
+    "name": "Rakan",
+    "cost": 7,
+    "traits": [
+      "Boy Band",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/rakan.png",
+    "cardUrl": "images/champions/rakan_card.png"
+  },
+  {
+    "id": 3,
+    "name": "Smeech",
+    "cost": 7,
+    "traits": [
+      "Jazz",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/smeech.png",
+    "cardUrl": "images/champions/smeech_card.png"
+  },
+  {
+    "id": 4,
+    "name": "Sona",
+    "cost": 7,
+    "traits": [
+      "Producer",
+      "Collab",
+      "Ionic Spark"
+    ],
+    "avatarUrl": "images/champions/sona.png",
+    "cardUrl": "images/champions/sona_card.png"
+  },
+  {
+    "id": 5,
+    "name": "Akali",
+    "cost": 5,
+    "traits": [
+      "K/DA"
+    ],
+    "avatarUrl": "images/champions/akali.png",
+    "cardUrl": "images/champions/akali_card.png"
+  },
+  {
+    "id": 6,
+    "name": "Aphelios",
+    "cost": 5,
+    "traits": [
+      "Heartsteel"
+    ],
+    "avatarUrl": "images/champions/aphelios.png",
+    "cardUrl": "images/champions/aphelios_card.png"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Mundo",
+    "cost": 5,
+    "traits": [
+      "Record Mogul",
+      "Manager"
+    ],
+    "avatarUrl": "images/champions/dr._mundo.png",
+    "cardUrl": "images/champions/dr._mundo_card.png"
+  },
+  {
+    "id": 8,
+    "name": "Gwen",
+    "cost": 5,
+    "traits": [
+      "Ionic Spark",
+      "Melodic Heart"
+    ],
+    "avatarUrl": "images/champions/gwen.png",
+    "cardUrl": "images/champions/gwen_card.png"
+  },
+  {
+    "id": 9,
+    "name": "Janna",
+    "cost": 5,
+    "traits": [
+      "Gu Feng",
+      "Windblessed",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/janna.png",
+    "cardUrl": "images/champions/janna_card.png"
+  },
+  {
+    "id": 10,
+    "name": "Lee Sin",
+    "cost": 5,
+    "traits": [
+      "Gu Feng"
+    ],
+    "avatarUrl": "images/champions/lee_sin.png",
+    "cardUrl": "images/champions/lee_sin_card.png"
+  },
+  {
+    "id": 11,
+    "name": "Miss Fortune",
+    "cost": 5,
+    "traits": [
+      "8-Bit",
+      "Hitmaker"
+    ],
+    "avatarUrl": "images/champions/miss_fortune.png",
+    "cardUrl": "images/champions/miss_fortune_card.png"
+  },
+  {
+    "id": 12,
+    "name": "Mordekaiser",
+    "cost": 5,
+    "traits": [
+      "Pentakill"
+    ],
+    "avatarUrl": "images/champions/mordekaiser.png",
+    "cardUrl": "images/champions/mordekaiser_card.png"
+  },
+  {
+    "id": 13,
+    "name": "Nidalee",
+    "cost": 5,
+    "traits": [
+      "Mariachi",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/nidalee.png",
+    "cardUrl": "images/champions/nidalee_card.png"
+  },
+  {
+    "id": 14,
+    "name": "Nunu & Willump",
+    "cost": 5,
+    "traits": [
+      "Disco",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/nunu_and_willump.png",
+    "cardUrl": "images/champions/nunu_and_willump_card.png"
+  },
+  {
+    "id": 15,
+    "name": "Pyke",
+    "cost": 5,
+    "traits": [
+      "Rock",
+      "Renegade"
+    ],
+    "avatarUrl": "images/champions/pyke.png",
+    "cardUrl": "images/champions/pyke_card.png"
+  },
+  {
+    "id": 16,
+    "name": "Rell",
+    "cost": 5,
+    "traits": [
+      "R&B",
+      "Beat Master"
+    ],
+    "avatarUrl": "images/champions/rell.png",
+    "cardUrl": "images/champions/rell_card.png"
+  },
+  {
+    "id": 17,
+    "name": "Taliyah",
+    "cost": 5,
+    "traits": [
+      "Beach Pop",
+      "Encore"
+    ],
+    "avatarUrl": "images/champions/taliyah.png",
+    "cardUrl": "images/champions/taliyah_card.png"
+  },
+  {
+    "id": 18,
+    "name": "Teemo",
+    "cost": 5,
+    "traits": [
+      "Hyperpop",
+      "Hype Man"
+    ],
+    "avatarUrl": "images/champions/teemo.png",
+    "cardUrl": "images/champions/teemo_card.png"
+  },
+  {
+    "id": 19,
+    "name": "Twisted Fate",
+    "cost": 5,
+    "traits": [
+      "Tango",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/twisted_fate.png",
+    "cardUrl": "images/champions/twisted_fate_card.png"
+  },
+  {
+    "id": 20,
+    "name": "Vi",
+    "cost": 5,
+    "traits": [
+      "EDM",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/vi.png",
+    "cardUrl": "images/champions/vi_card.png"
+  },
+  {
+    "id": 21,
+    "name": "Vladimir",
+    "cost": 5,
+    "traits": [
+      "Classical",
+      "Arcanist"
+    ],
+    "avatarUrl": "images/champions/vladimir.png",
+    "cardUrl": "images/champions/vladimir_card.png"
+  },
+  {
+    "id": 22,
+    "name": "Zeri",
+    "cost": 5,
+    "traits": [
+      "Goth",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/zeri.png",
+    "cardUrl": "images/champions/zeri_card.png"
+  },
+  {
+    "id": 23,
+    "name": "Ahri",
+    "cost": 4,
+    "traits": [
+      "K/DA",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/ahri.png",
+    "cardUrl": "images/champions/ahri_card.png"
+  },
+  {
+    "id": 24,
+    "name": "Alistar",
+    "cost": 4,
+    "traits": [
+      "Country"
+    ],
+    "avatarUrl": "images/champions/alistar.png",
+    "cardUrl": "images/champions/alistar_card.png"
+  },
+  {
+    "id": 25,
+    "name": "Alune",
+    "cost": 4,
+    "traits": [
+      "Heartsteel",
+      "Manager",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/alune.png",
+    "cardUrl": "images/champions/alune_card.png"
+  },
+  {
+    "id": 26,
+    "name": "Aurora",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Renegade"
+    ],
+    "avatarUrl": "images/champions/aurora.png",
+    "cardUrl": "images/champions/aurora_card.png"
+  },
+  {
+    "id": 27,
+    "name": "Garen",
+    "cost": 4,
+    "traits": [
+      "Synthwave",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/garen.png",
+    "cardUrl": "images/champions/garen_card.png"
+  },
+  {
+    "id": 28,
+    "name": "Graves",
+    "cost": 4,
+    "traits": [
+      "Beach Pop",
+      "Renegade"
+    ],
+    "avatarUrl": "images/champions/graves.png",
+    "cardUrl": "images/champions/graves_card.png"
+  },
+  {
+    "id": 29,
+    "name": "Jhin",
+    "cost": 4,
+    "traits": [
+      "Classical",
+      "Encore"
+    ],
+    "avatarUrl": "images/champions/jhin.png",
+    "cardUrl": "images/champions/jhin_card.png"
+  },
+  {
+    "id": 30,
+    "name": "Jinx",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Hitmaker"
+    ],
+    "avatarUrl": "images/champions/jinx.png",
+    "cardUrl": "images/champions/jinx_card.png"
+  },
+  {
+    "id": 31,
+    "name": "Kayle",
+    "cost": 4,
+    "traits": [
+      "Pentakill",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/kayle.png",
+    "cardUrl": "images/champions/kayle_card.png"
+  },
+  {
+    "id": 32,
+    "name": "Leona",
+    "cost": 4,
+    "traits": [
+      "K/DA",
+      "Bodyguard",
+      "Manager"
+    ],
+    "avatarUrl": "images/champions/leona.png",
+    "cardUrl": "images/champions/leona_card.png"
+  },
+  {
+    "id": 33,
+    "name": "Locke",
+    "cost": 4,
+    "traits": [
+      "Rock",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/locke.png",
+    "cardUrl": "images/champions/locke_card.png"
+  },
+  {
+    "id": 34,
+    "name": "Mel",
+    "cost": 4,
+    "traits": [
+      "R&B",
+      "Arcanist"
+    ],
+    "avatarUrl": "images/champions/mel.png",
+    "cardUrl": "images/champions/mel_card.png"
+  },
+  {
+    "id": 35,
+    "name": "Shyvana",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/shyvana.png",
+    "cardUrl": "images/champions/shyvana_card.png"
+  },
+  {
+    "id": 36,
+    "name": "Thresh",
+    "cost": 4,
+    "traits": [
+      "Classical",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/thresh.png",
+    "cardUrl": "images/champions/thresh_card.png"
+  },
+  {
+    "id": 37,
+    "name": "Vayne",
+    "cost": 4,
+    "traits": [
+      "Rock",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/vayne.png",
+    "cardUrl": "images/champions/vayne_card.png"
+  },
+  {
+    "id": 38,
+    "name": "Wukong",
+    "cost": 4,
+    "traits": [
+      "Gu Feng"
+    ],
+    "avatarUrl": "images/champions/wukong.png",
+    "cardUrl": "images/champions/wukong_card.png"
+  },
+  {
+    "id": 39,
+    "name": "Xayah",
+    "cost": 4,
+    "traits": [
+      "Gu Feng",
+      "Hitmaker"
+    ],
+    "avatarUrl": "images/champions/xayah.png",
+    "cardUrl": "images/champions/xayah_card.png"
+  },
+  {
+    "id": 40,
+    "name": "Yasuo",
+    "cost": 4,
+    "traits": [
+      "True Damage",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/yasuo.png",
+    "cardUrl": "images/champions/yasuo_card.png"
+  },
+  {
+    "id": 41,
+    "name": "Yone",
+    "cost": 4,
+    "traits": [
+      "Heartsteel",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/yone.png",
+    "cardUrl": "images/champions/yone_card.png"
+  },
+  {
+    "id": 42,
+    "name": "Yorick",
+    "cost": 4,
+    "traits": [
+      "Pentakill",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/yorick.png",
+    "cardUrl": "images/champions/yorick_card.png"
+  },
+  {
+    "id": 43,
+    "name": "Yuumi",
+    "cost": 4,
+    "traits": [
+      "Illbeats",
+      "Encore",
+      "Collab"
+    ],
+    "avatarUrl": "images/champions/yuumi.png",
+    "cardUrl": "images/champions/yuumi_card.png"
+  },
+  {
+    "id": 44,
+    "name": "Zac",
+    "cost": 4,
+    "traits": [
+      "Beach Pop",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/zac.png",
+    "cardUrl": "images/champions/zac_card.png"
+  },
+  {
+    "id": 45,
+    "name": "Amumu",
+    "cost": 3,
+    "traits": [
+      "Emo"
+    ],
+    "avatarUrl": "images/champions/amumu.png",
+    "cardUrl": "images/champions/amumu_card.png"
+  },
+  {
+    "id": 46,
+    "name": "Bard",
+    "cost": 3,
+    "traits": [
+      "Jazz",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/bard.png",
+    "cardUrl": "images/champions/bard_card.png"
+  },
+  {
+    "id": 47,
+    "name": "Braum",
+    "cost": 3,
+    "traits": [
+      "Illbeats",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/braum.png",
+    "cardUrl": "images/champions/braum_card.png"
+  },
+  {
+    "id": 48,
+    "name": "Briar",
+    "cost": 3,
+    "traits": [
+      "Ionic Spark",
+      "Slayer",
+      "Collab"
+    ],
+    "avatarUrl": "images/champions/briar.png",
+    "cardUrl": "images/champions/briar_card.png"
+  },
+  {
+    "id": 49,
+    "name": "Draven",
+    "cost": 3,
+    "traits": [
+      "Illbeats",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/draven.png",
+    "cardUrl": "images/champions/draven_card.png"
+  },
+  {
+    "id": 50,
+    "name": "Ekko",
+    "cost": 3,
+    "traits": [
+      "True Damage",
+      "Juggernaut",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/ekko.png",
+    "cardUrl": "images/champions/ekko_card.png"
+  },
+  {
+    "id": 51,
+    "name": "Evelynn",
+    "cost": 3,
+    "traits": [
+      "K/DA",
+      "Renegade"
+    ],
+    "avatarUrl": "images/champions/evelynn.png",
+    "cardUrl": "images/champions/evelynn_card.png"
+  },
+  {
+    "id": 52,
+    "name": "Galio",
+    "cost": 3,
+    "traits": [
+      "Jazz",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/galio.png",
+    "cardUrl": "images/champions/galio_card.png"
+  },
+  {
+    "id": 53,
+    "name": "K'Sante",
+    "cost": 3,
+    "traits": [
+      "Heartsteel",
+      "Bodyguard"
+    ],
+    "avatarUrl": "images/champions/ksante.png",
+    "cardUrl": "images/champions/ksante_card.png"
+  },
+  {
+    "id": 54,
+    "name": "Kai'Sa",
+    "cost": 3,
+    "traits": [
+      "K/DA",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/kaisa.png",
+    "cardUrl": "images/champions/kaisa_card.png"
+  },
+  {
+    "id": 55,
+    "name": "Malzahar",
+    "cost": 3,
+    "traits": [
+      "Composer",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/malzahar.png",
+    "cardUrl": "images/champions/malzahar_card.png"
+  },
+  {
+    "id": 56,
+    "name": "Senna",
+    "cost": 3,
+    "traits": [
+      "True Damage",
+      "Hitmaker"
+    ],
+    "avatarUrl": "images/champions/senna.png",
+    "cardUrl": "images/champions/senna_card.png"
+  },
+  {
+    "id": 57,
+    "name": "Swain",
+    "cost": 3,
+    "traits": [
+      "Rock",
+      "Arcanist",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/swain.png",
+    "cardUrl": "images/champions/swain_card.png"
+  },
+  {
+    "id": 58,
+    "name": "Syndra",
+    "cost": 3,
+    "traits": [
+      "Beach Pop",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/syndra.png",
+    "cardUrl": "images/champions/syndra_card.png"
+  },
+  {
+    "id": 59,
+    "name": "Tibbers",
+    "cost": 3,
+    "traits": [
+      "Ionic Spark",
+      "Bodyguard"
+    ],
+    "avatarUrl": "images/champions/tibbers.png",
+    "cardUrl": "images/champions/tibbers_card.png"
+  },
+  {
+    "id": 60,
+    "name": "Viego",
+    "cost": 3,
+    "traits": [
+      "Pentakill",
+      "Choreographer",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/viego.png",
+    "cardUrl": "images/champions/viego_card.png"
+  },
+  {
+    "id": 61,
+    "name": "Annie",
+    "cost": 2,
+    "traits": [
+      "Ionic Spark",
+      "Arcanist",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/annie.png",
+    "cardUrl": "images/champions/annie_card.png"
+  },
+  {
+    "id": 62,
+    "name": "Ashe",
+    "cost": 2,
+    "traits": [
+      "Beach Pop",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/ashe.png",
+    "cardUrl": "images/champions/ashe_card.png"
+  },
+  {
+    "id": 63,
+    "name": "Camille",
+    "cost": 2,
+    "traits": [
+      "Rock",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/camille.png",
+    "cardUrl": "images/champions/camille_card.png"
+  },
+  {
+    "id": 64,
+    "name": "Ezreal",
+    "cost": 2,
+    "traits": [
+      "Heartsteel",
+      "Encore"
+    ],
+    "avatarUrl": "images/champions/ezreal.png",
+    "cardUrl": "images/champions/ezreal_card.png"
+  },
+  {
+    "id": 65,
+    "name": "Gragas",
+    "cost": 2,
+    "traits": [
+      "K/DA",
+      "Juggernaut",
+      "Collab"
+    ],
+    "avatarUrl": "images/champions/gragas.png",
+    "cardUrl": "images/champions/gragas_card.png"
+  },
+  {
+    "id": 66,
+    "name": "Illaoi",
+    "cost": 2,
+    "traits": [
+      "Illbeats",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/illaoi.png",
+    "cardUrl": "images/champions/illaoi_card.png"
+  },
+  {
+    "id": 67,
+    "name": "Jax",
+    "cost": 2,
+    "traits": [
+      "EDM",
+      "Bodyguard",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/jax.png",
+    "cardUrl": "images/champions/jax_card.png"
+  },
+  {
+    "id": 68,
+    "name": "Karthus",
+    "cost": 2,
+    "traits": [
+      "Pentakill",
+      "Arcanist",
+      "Collab"
+    ],
+    "avatarUrl": "images/champions/karthus.png",
+    "cardUrl": "images/champions/karthus_card.png"
+  },
+  {
+    "id": 69,
+    "name": "Lucian",
+    "cost": 2,
+    "traits": [
+      "Jazz",
+      "Hitmaker",
+      "Encore"
+    ],
+    "avatarUrl": "images/champions/lucian.png",
+    "cardUrl": "images/champions/lucian_card.png"
+  },
+  {
+    "id": 70,
+    "name": "Lulu",
+    "cost": 2,
+    "traits": [
+      "Hyperpop",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/lulu.png",
+    "cardUrl": "images/champions/lulu_card.png"
+  },
+  {
+    "id": 71,
+    "name": "Lux",
+    "cost": 2,
+    "traits": [
+      "Ionic Spark",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/lux.png",
+    "cardUrl": "images/champions/lux_card.png"
+  },
+  {
+    "id": 72,
+    "name": "Nasus",
+    "cost": 2,
+    "traits": [
+      "Classical",
+      "Bodyguard"
+    ],
+    "avatarUrl": "images/champions/nasus.png",
+    "cardUrl": "images/champions/nasus_card.png"
+  },
+  {
+    "id": 73,
+    "name": "Qiyana",
+    "cost": 2,
+    "traits": [
+      "True Damage",
+      "Renegade"
+    ],
+    "avatarUrl": "images/champions/qiyana.png",
+    "cardUrl": "images/champions/qiyana_card.png"
+  },
+  {
+    "id": 74,
+    "name": "Renata Glasc",
+    "cost": 2,
+    "traits": [
+      "Classical",
+      "Choreographer"
+    ],
+    "avatarUrl": "images/champions/renata_glasc.png",
+    "cardUrl": "images/champions/renata_glasc_card.png"
+  },
+  {
+    "id": 75,
+    "name": "Renekton",
+    "cost": 2,
+    "traits": [
+      "Beach Pop",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/renekton.png",
+    "cardUrl": "images/champions/renekton_card.png"
+  },
+  {
+    "id": 76,
+    "name": "Samira",
+    "cost": 2,
+    "traits": [
+      "Classical",
+      "Renegade",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/samira.png",
+    "cardUrl": "images/champions/samira_card.png"
+  },
+  {
+    "id": 77,
+    "name": "Seraphine",
+    "cost": 2,
+    "traits": [
+      "Indie"
+    ],
+    "avatarUrl": "images/champions/seraphine.png",
+    "cardUrl": "images/champions/seraphine_card.png"
+  },
+  {
+    "id": 78,
+    "name": "Tristana",
+    "cost": 2,
+    "traits": [
+      "Hyperpop",
+      "Hitmaker"
+    ],
+    "avatarUrl": "images/champions/tristana.png",
+    "cardUrl": "images/champions/tristana_card.png"
+  },
+  {
+    "id": 79,
+    "name": "Elise",
+    "cost": 1,
+    "traits": [
+      "Ionic Spark",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/elise.png",
+    "cardUrl": "images/champions/elise_card.png"
+  },
+  {
+    "id": 80,
+    "name": "Gnar",
+    "cost": 1,
+    "traits": [
+      "Pentakill",
+      "Trickshot"
+    ],
+    "avatarUrl": "images/champions/gnar.png",
+    "cardUrl": "images/champions/gnar_card.png"
+  },
+  {
+    "id": 81,
+    "name": "Katarina",
+    "cost": 1,
+    "traits": [
+      "Classical",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/katarina.png",
+    "cardUrl": "images/champions/katarina_card.png"
+  },
+  {
+    "id": 82,
+    "name": "Kayn",
+    "cost": 1,
+    "traits": [
+      "Heartsteel",
+      "Slayer"
+    ],
+    "avatarUrl": "images/champions/kayn.png",
+    "cardUrl": "images/champions/kayn_card.png"
+  },
+  {
+    "id": 83,
+    "name": "Kennen",
+    "cost": 1,
+    "traits": [
+      "True Damage",
+      "Bodyguard"
+    ],
+    "avatarUrl": "images/champions/kennen.png",
+    "cardUrl": "images/champions/kennen_card.png"
+  },
+  {
+    "id": 84,
+    "name": "Kobuko",
+    "cost": 1,
+    "traits": [
+      "Hyperpop",
+      "Frontman"
+    ],
+    "avatarUrl": "images/champions/kobuko.png",
+    "cardUrl": "images/champions/kobuko_card.png"
+  },
+  {
+    "id": 85,
+    "name": "Lillia",
+    "cost": 1,
+    "traits": [
+      "K/DA",
+      "Bodyguard"
+    ],
+    "avatarUrl": "images/champions/lillia.png",
+    "cardUrl": "images/champions/lillia_card.png"
+  },
+  {
+    "id": 86,
+    "name": "Neeko",
+    "cost": 1,
+    "traits": [
+      "K/DA",
+      "Encore",
+      "Prodigy"
+    ],
+    "avatarUrl": "images/champions/neeko.png",
+    "cardUrl": "images/champions/neeko_card.png"
+  },
+  {
+    "id": 87,
+    "name": "Olaf",
+    "cost": 1,
+    "traits": [
+      "Pentakill",
+      "Rock",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/olaf.png",
+    "cardUrl": "images/champions/olaf_card.png"
+  },
+  {
+    "id": 88,
+    "name": "Sett",
+    "cost": 1,
+    "traits": [
+      "Heartsteel",
+      "Frontman",
+      "Collab"
+    ],
+    "avatarUrl": "images/champions/sett.png",
+    "cardUrl": "images/champions/sett_card.png"
+  },
+  {
+    "id": 89,
+    "name": "Taric",
+    "cost": 1,
+    "traits": [
+      "Beach Pop",
+      "Juggernaut"
+    ],
+    "avatarUrl": "images/champions/taric.png",
+    "cardUrl": "images/champions/taric_card.png"
+  },
+  {
+    "id": 90,
+    "name": "Varus",
+    "cost": 1,
+    "traits": [
+      "Rock",
+      "Encore"
+    ],
+    "avatarUrl": "images/champions/varus.png",
+    "cardUrl": "images/champions/varus_card.png"
+  },
+  {
+    "id": 91,
+    "name": "Yunara",
+    "cost": 1,
+    "traits": [
+      "Ionic Spark",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/yunara.png",
+    "cardUrl": "images/champions/yunara_card.png"
+  },
+  {
+    "id": 92,
+    "name": "Ziggs",
+    "cost": 1,
+    "traits": [
+      "Hyperpop",
+      "Arcanist",
+      "Swiftstriker"
+    ],
+    "avatarUrl": "images/champions/ziggs.png",
+    "cardUrl": "images/champions/ziggs_card.png"
+  },
+  {
+    "id": 93,
+    "name": "Zoe",
+    "cost": 1,
+    "traits": [
+      "Beach Pop",
+      "Arcanist"
+    ],
+    "avatarUrl": "images/champions/zoe.png",
+    "cardUrl": "images/champions/zoe_card.png"
+  }
+]

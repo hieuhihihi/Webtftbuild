@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập - TFT Team Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #090d16;
+      --bg-card: rgba(18, 25, 39, 0.82);
+      --bg-input: rgba(11, 16, 27, 0.85);
+      --border-card: rgba(148, 163, 184, 0.14);
+      --border-input: rgba(148, 163, 184, 0.18);
+      --gold: #f0c44d;
+      --gold-hover: #fde073;
+      --purple: #7c3aed;
+      --teal: #14b8a6;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --danger: #ef4444;
+      --success: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(124, 58, 237, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 82% 80%, rgba(20, 184, 166, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 50% 0%, rgba(240, 196, 77, 0.08) 0%, transparent 50%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .auth-card {
+      width: 100%;
+      max-width: 430px;
+      background: var(--bg-card);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 38px 34px;
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      position: relative;
+    }
+
+    .auth-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 24px;
+      right: 24px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), var(--purple), transparent);
+      opacity: 0.85;
+    }
+
+    .auth-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(240, 196, 77, 0.1);
+      border: 1px solid rgba(240, 196, 77, 0.28);
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .auth-title {
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+
+    .auth-subtitle {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 8px;
+    }
+
+    .input-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .input-icon {
+      position: absolute;
+      left: 13px;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      pointer-events: none;
+      transition: color 0.2s;
+    }
+
+    .form-input {
+      width: 100%;
+      height: 46px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-input);
+      border-radius: 10px;
+      padding: 0 14px 0 40px;
+      color: var(--text-main);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .form-input.has-toggle {
+      padding-right: 64px;
+    }
+
+    .form-input::placeholder {
+      color: #5b667a;
+    }
+
+    .form-input:focus {
+      border-color: var(--gold);
+      background: rgba(15, 23, 42, 0.95);
+      box-shadow: 0 0 0 3px rgba(240, 196, 77, 0.16);
+    }
+
+    .input-wrapper:focus-within .input-icon {
+      color: var(--gold);
+    }
+
+    .toggle-pwd-btn {
+      position: absolute;
+      right: 10px;
+      background: rgba(240, 196, 77, 0.08);
+      border: 1px solid rgba(240, 196, 77, 0.2);
+      border-radius: 6px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 5px 9px;
+      font-family: inherit;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .toggle-pwd-btn:hover {
+      background: rgba(240, 196, 77, 0.18);
+      color: var(--gold-hover);
+    }
+
+    .form-options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+      font-size: 13px;
+    }
+
+    .remember-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .remember-label input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--gold);
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .link-gold {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .link-gold:hover {
+      text-decoration: underline;
+      color: var(--gold-hover);
+    }
+
+    .btn-submit {
+      width: 100%;
+      height: 46px;
+      background: linear-gradient(135deg, #f3cb57 0%, #e0ab2b 100%);
+      color: #0b0f19;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Chakra Petch', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(240, 196, 77, 0.25);
+      transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+    }
+
+    .btn-submit:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 10px 28px rgba(240, 196, 77, 0.35);
+      transform: translateY(-1px);
+    }
+
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    .btn-submit:focus-visible,
+    .toggle-pwd-btn:focus-visible,
+    .link-gold:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .auth-footer {
+      text-align: center;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .alert-box {
+      display: none;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 18px;
+      line-height: 1.45;
+    }
+
+    .alert-box.error {
+      display: block;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      color: #fca5a5;
+    }
+
+    .alert-box.success {
+      display: block;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.38);
+      color: #86efac;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="auth-card">
+    <div class="auth-header">
+      <div class="brand-pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+        </svg>
+        <span>TFT TEAM BUILDER</span>
+      </div>
+      <h1 class="auth-title" id="auth-title">Chào mừng trở lại</h1>
+      <p class="auth-subtitle" id="auth-subtitle">Đăng nhập để lưu và quản lý đội hình ĐTCL của bạn</p>
+    </div>
+
+    <div id="auth-alert" class="alert-box" role="alert"></div>
+
+    <form id="auth-form">
+      <div class="form-group">
+        <label class="form-label" for="username">Tên đăng nhập</label>
+        <div class="input-wrapper">
+          <span class="input-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </span>
+          <input type="text" id="username" class="form-input" placeholder="Nhập tên đăng nhập" autocomplete="username" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="password">Mật khẩu</label>
+        <div class="input-wrapper">
+          <span class="input-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </span>
+          <input type="password" id="password" class="form-input has-toggle" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
+          <button type="button" class="toggle-pwd-btn" id="toggle-pwd">Hiện</button>
+        </div>
+      </div>
+
+      <div class="form-group" id="confirm-group" style="display: none;">
+        <label class="form-label" for="confirm-password">Xác nhận mật khẩu</label>
+        <div class="input-wrapper">
+          <span class="input-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </span>
+          <input type="password" id="confirm-password" class="form-input" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+        </div>
+      </div>
+
+      <div class="form-options" id="login-options">
+        <label class="remember-label">
+          <input type="checkbox" id="remember-me" checked>
+          <span>Ghi nhớ đăng nhập</span>
+        </label>
+        <button type="button" class="link-gold" id="btn-forgot">Quên mật khẩu?</button>
+      </div>
+
+      <button type="submit" class="btn-submit" id="btn-submit">
+        <span>ĐĂNG NHẬP</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      <span id="footer-text">Chưa có tài khoản?</span>
+      <button type="button" class="link-gold" id="btn-switch-mode">Đăng ký ngay</button>
+    </div>
+  </div>
+
+  <script>
+    (function checkAlreadyLoggedIn() {
+      const savedUser = localStorage.getItem('tft_user') || sessionStorage.getItem('tft_user');
+      if (savedUser) {
+        window.location.replace('home.html');
+      }
+    })();
+
+    let isRegisterMode = false;
+
+    const authTitle = document.getElementById('auth-title');
+    const authSubtitle = document.getElementById('auth-subtitle');
+    const confirmGroup = document.getElementById('confirm-group');
+    const confirmInput = document.getElementById('confirm-password');
+    const loginOptions = document.getElementById('login-options');
+    const btnSubmit = document.getElementById('btn-submit');
+    const footerText = document.getElementById('footer-text');
+    const btnSwitchMode = document.getElementById('btn-switch-mode');
+    const alertBox = document.getElementById('auth-alert');
+    const usernameInput = document.getElementById('username');
+    const passwordInput = document.getElementById('password');
+    const togglePwdBtn = document.getElementById('toggle-pwd');
+
+    function showAlert(msg, type) {
+      alertBox.textContent = msg;
+      alertBox.className = 'alert-box ' + type;
+    }
+
+    function clearAlert() {
+      alertBox.textContent = '';
+      alertBox.className = 'alert-box';
+    }
+
+    togglePwdBtn.addEventListener('click', () => {
+      const isHidden = passwordInput.type === 'password';
+      passwordInput.type = isHidden ? 'text' : 'password';
+      togglePwdBtn.textContent = isHidden ? 'Ẩn' : 'Hiện';
+    });
+
+    btnSwitchMode.addEventListener('click', () => {
+      isRegisterMode = !isRegisterMode;
+      clearAlert();
+      const submitSpan = btnSubmit.querySelector('span');
+      if (isRegisterMode) {
+        authTitle.textContent = 'Tạo tài khoản mới';
+        authSubtitle.textContent = 'Đăng ký để xây dựng và lưu trữ đội hình ĐTCL của bạn';
+        confirmGroup.style.display = 'block';
+        confirmInput.required = true;
+        loginOptions.style.display = 'none';
+        submitSpan.textContent = 'ĐĂNG KÝ';
+        footerText.textContent = 'Đã có tài khoản?';
+        btnSwitchMode.textContent = 'Đăng nhập ngay';
+      } else {
+        authTitle.textContent = 'Chào mừng trở lại';
+        authSubtitle.textContent = 'Đăng nhập để lưu và quản lý đội hình ĐTCL của bạn';
+        confirmGroup.style.display = 'none';
+        confirmInput.required = false;
+        loginOptions.style.display = 'flex';
+        submitSpan.textContent = 'ĐĂNG NHẬP';
+        footerText.textContent = 'Chưa có tài khoản?';
+        btnSwitchMode.textContent = 'Đăng ký ngay';
+      }
+    });
+
+    document.getElementById('btn-forgot').addEventListener('click', () => {
+      showAlert('Mẹo: Bạn có thể đăng ký tài khoản mới hoặc đăng nhập với tên bất kỳ để vào trang chủ.', 'success');
+    });
+
+    function getUsersStore() {
+      try {
+        return JSON.parse(localStorage.getItem('tft_accounts') || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveUsersStore(users) {
+      localStorage.setItem('tft_accounts', JSON.stringify(users));
+    }
+
+    document.getElementById('auth-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      clearAlert();
+
+      const username = usernameInput.value.trim();
+      const password = passwordInput.value;
+
+      if (!username || !password) {
+        showAlert('Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu.', 'error');
+        return;
+      }
+
+      const users = getUsersStore();
+
+      if (isRegisterMode) {
+        const confirmPwd = confirmInput.value;
+        if (password.length < 3) {
+          showAlert('Mật khẩu cần tối thiểu 3 ký tự.', 'error');
+          return;
+        }
+        if (password !== confirmPwd) {
+          showAlert('Mật khẩu xác nhận không khớp.', 'error');
+          return;
+        }
+        if (users[username.toLowerCase()]) {
+          showAlert('Tên đăng nhập đã tồn tại. Vui lòng chọn tên khác.', 'error');
+          return;
+        }
+
+        users[username.toLowerCase()] = { username, password };
+        saveUsersStore(users);
+
+        localStorage.setItem('tft_user', JSON.stringify({ username, loginAt: Date.now() }));
+        showAlert('Đăng ký thành công! Đang chuyển vào trang chủ...', 'success');
+        setTimeout(() => {
+          window.location.href = 'home.html';
+        }, 350);
+      } else {
+        const existing = users[username.toLowerCase()];
+        if (existing && existing.password !== password) {
+          showAlert('Sai mật khẩu cho tài khoản "' + existing.username + '".', 'error');
+          return;
+        }
+
+        if (!existing) {
+          users[username.toLowerCase()] = { username, password };
+          saveUsersStore(users);
+        }
+
+        const userObj = JSON.stringify({ username: existing ? existing.username : username, loginAt: Date.now() });
+        if (document.getElementById('remember-me').checked) {
+          localStorage.setItem('tft_user', userObj);
+          sessionStorage.removeItem('tft_user');
+        } else {
+          sessionStorage.setItem('tft_user', userObj);
+          localStorage.removeItem('tft_user');
+        }
+
+        window.location.href = 'home.html';
+      }
+    });
+  </script>
+</body>
+</html>

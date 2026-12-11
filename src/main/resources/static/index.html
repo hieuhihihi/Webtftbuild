@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TFT Team Builder - Đang chuyển hướng...</title>
+  <style>
+    body {
+      background: #0c1017;
+      color: #cbd5e1;
+      font-family: sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+  </style>
+  <script>
+    const loggedIn = localStorage.getItem('tft_user') || sessionStorage.getItem('tft_user');
+    window.location.replace(loggedIn ? 'home.html' : 'login.html');
+  </script>
+</head>
+<body>
+  <p>Đang chuyển hướng...</p>
+</body>
+</html>

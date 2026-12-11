@@ -1,0 +1,1512 @@
+[
+  {
+    "name": "Ngoại Đạo",
+    "englishName": "True Damage",
+    "breakpoints": "2,3,4,5",
+    "icon": "💎",
+    "iconUrl": "",
+    "description": "Tướng Ngoại Đạo nhận thêm Tỷ Lệ Chí Mạng và Sát Thương Chí Mạng. Kỹ năng có thể gây sát thương chí mạng.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "15% Tỷ Lệ Chí Mạng và 12% Sát Thương Chí Mạng."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "20% Tỷ Lệ Chí Mạng và 18% Sát Thương Chí Mạng."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "25% Tỷ Lệ Chí Mạng và 25% Sát Thương Chí Mạng."
+      },
+      {
+        "level": 5,
+        "badge": "prismatic",
+        "desc": "30% Tỷ Lệ Chí Mạng, 30% STCM và nhận thêm 12% Chống Chịu."
+      }
+    ]
+  },
+  {
+    "name": "True Damage",
+    "englishName": "True Damage",
+    "breakpoints": "2,4,6,9",
+    "icon": "💎",
+    "iconUrl": "",
+    "description": "Gây thêm sát thương chuẩn. Nếu mang theo trang bị, kích hoạt thêm hiệu ứng Lấp Lánh độc quyền.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+15% Sát thương chuẩn."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+30% Sát thương chuẩn."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+45% Sát thương chuẩn."
+      },
+      {
+        "level": 9,
+        "badge": "prismatic",
+        "desc": "+125% Sát thương chuẩn, trang bị Lấp Lánh trở thành bản Ánh Sáng!"
+      }
+    ]
+  },
+  {
+    "name": "Jazz",
+    "englishName": "Jazz",
+    "breakpoints": "2,3,4",
+    "icon": "🎷",
+    "iconUrl": "",
+    "description": "Cả đội nhận thêm Máu tối đa và Khuếch Đại Sát Thương với mỗi Tộc/Hệ đang kích hoạt trên bàn cờ (trừ Tộc/Hệ riêng).",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+1.5% Máu và +1% Khuếch Đại Sát Thương mỗi Tộc/Hệ."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "+2.5% Máu và +1.5% Khuếch Đại Sát Thương mỗi Tộc/Hệ."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "+3.5% Máu và +2% Khuếch Đại Sát Thương mỗi Tộc/Hệ."
+      }
+    ]
+  },
+  {
+    "name": "Thần Đồng",
+    "englishName": "Prodigy",
+    "breakpoints": "2,3,4,5",
+    "icon": "🔮",
+    "iconUrl": "",
+    "description": "Cả đội được tăng tốc độ hồi Năng Lượng mỗi giây. Tướng Thần Đồng nhận lượng Năng Lượng nhiều hơn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Cả đội +1 Năng lượng/giây • Tướng Thần Đồng +3 Năng lượng/giây."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Cả đội +2 Năng lượng/giây • Tướng Thần Đồng +5 Năng lượng/giây."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Cả đội +3 Năng lượng/giây • Tướng Thần Đồng +7 Năng lượng/giây."
+      },
+      {
+        "level": 5,
+        "badge": "prismatic",
+        "desc": "Cả đội +4 Năng lượng/giây • Tướng Thần Đồng +9 Năng lượng/giây. Đồng minh ít Máu nhất được hồi Máu bằng 12% sát thương Thần Đồng gây ra."
+      }
+    ]
+  },
+  {
+    "name": "Prodigy",
+    "englishName": "Prodigy",
+    "breakpoints": "2,4,6",
+    "icon": "🔮",
+    "iconUrl": "",
+    "description": "Cả đội được tăng tốc độ hồi Năng Lượng mỗi giây. Tướng Thần Đồng nhận lượng Năng Lượng nhiều hơn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Cả đội +1 Năng lượng/giây • Tướng Thần Đồng +3 Năng lượng/giây."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Cả đội +2.5 Năng lượng/giây • Tướng Thần Đồng +6 Năng lượng/giây."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Cả đội +4 Năng lượng/giây • Tướng Thần Đồng +10 Năng lượng/giây."
+      }
+    ]
+  },
+  {
+    "name": "K/DA",
+    "englishName": "K/DA",
+    "breakpoints": "3,5,7,10",
+    "icon": "👑",
+    "iconUrl": "",
+    "description": "K/DA mở khóa bài hát theo tổng cấp sao của các thành viên. Khi giao tranh bắt đầu và sau mỗi 8 giây, nhận hiệu ứng của từng bài hát đã mở.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "Mốc 3 sao (POP/STARS): Nhận 15% Lá Chắn."
+      },
+      {
+        "level": 5,
+        "badge": "silver",
+        "desc": "Mốc 5 sao (DRUM GO DUM): Giảm 10% Năng Lượng tối đa."
+      },
+      {
+        "level": 7,
+        "badge": "gold",
+        "desc": "Mốc 7 sao (VILLAIN): Tăng 60% Tốc Độ Đánh, giảm dần trong 8 giây."
+      },
+      {
+        "level": 10,
+        "badge": "prismatic",
+        "desc": "Mốc 10+ sao: Tăng 33% mọi hiệu ứng trước, làm choáng đối thủ 1.25s và gây sát thương phép bằng 16% Máu tối đa."
+      }
+    ]
+  },
+  {
+    "name": "Heartsteel",
+    "englishName": "Heartsteel",
+    "breakpoints": "3,5,7,10",
+    "icon": "🎸",
+    "iconUrl": "",
+    "description": "Thành viên Heartsteel cho cả đội chỉ số cộng thêm. Chọn 1 tướng yêu thích để cường hóa kỹ năng và chia sẻ 150% chỉ số.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "Nhận chỉ số cộng thêm từ từng tướng, chọn 1 tướng yêu thích để cường hóa."
+      },
+      {
+        "level": 5,
+        "badge": "silver",
+        "desc": "Chọn thêm 1 tướng yêu thích. Tăng 20% chỉ số cộng thêm."
+      },
+      {
+        "level": 7,
+        "badge": "gold",
+        "desc": "Tướng yêu thích chia sẻ 150% chỉ số cộng thêm của mình cho tất cả tướng Heartsteel."
+      },
+      {
+        "level": 10,
+        "badge": "prismatic",
+        "desc": "Lăng Kính: Vài giây sau khi giao tranh bắt đầu, cả nhóm lên xe lao qua và hạ gục đối thủ!"
+      }
+    ]
+  },
+  {
+    "name": "Pentakill",
+    "englishName": "Pentakill",
+    "breakpoints": "3,5,7,10",
+    "icon": "🤘",
+    "iconUrl": "",
+    "description": "Tướng Pentakill nhận thêm Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Khi kẻ địch lần đầu dưới 10% Máu, kết liễu ngay và triệu hồi quỷ nhỏ đồng minh.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "+15% SMCK và SMPT. Triệu hồi tối đa 2 quỷ nhỏ."
+      },
+      {
+        "level": 5,
+        "badge": "silver",
+        "desc": "+35% SMCK và SMPT. Triệu hồi tối đa 4 quỷ nhỏ."
+      },
+      {
+        "level": 7,
+        "badge": "gold",
+        "desc": "+35% SMCK và SMPT. Khi kẻ địch đầu tiên bị hạ gục, triệu hồi Thánh Nữ Sương Mù."
+      },
+      {
+        "level": 10,
+        "badge": "prismatic",
+        "desc": "+100% SMCK & SMPT, cả đội hóa điên cuồng tàn sát đấu trường!"
+      }
+    ]
+  },
+  {
+    "name": "Tốc Kích",
+    "englishName": "Swiftstriker",
+    "breakpoints": "2,3,4",
+    "icon": "⚡",
+    "iconUrl": "",
+    "description": "Cả đội nhận 10% Tốc Độ Đánh. Cứ mỗi 2 giây, tướng Tốc Kích nhận thêm Tốc Độ Đánh, tối đa 5 cộng dồn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Mỗi cộng dồn tăng +5% Tốc Độ Đánh."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Mỗi cộng dồn tăng +9% Tốc Độ Đánh."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Mỗi cộng dồn tăng +15% Tốc Độ Đánh."
+      }
+    ]
+  },
+  {
+    "name": "Swiftstriker",
+    "englishName": "Swiftstriker",
+    "breakpoints": "2,4,6",
+    "icon": "⚡",
+    "iconUrl": "",
+    "description": "Cả đội nhận 10% Tốc Độ Đánh. Cứ mỗi 2 giây, tướng Tốc Kích nhận thêm Tốc Độ Đánh, tối đa 5 cộng dồn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Mỗi cộng dồn tăng +5% Tốc Độ Đánh."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Mỗi cộng dồn tăng +10% Tốc Độ Đánh."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Mỗi cộng dồn tăng +18% Tốc Độ Đánh."
+      }
+    ]
+  },
+  {
+    "name": "Xạ Thuật Sư",
+    "englishName": "Trickshot",
+    "breakpoints": "2,3,4",
+    "icon": "🏹",
+    "iconUrl": "",
+    "description": "Kỹ năng của tướng Xạ Thuật Sư nảy sang mục tiêu khác. Mỗi lần nảy gây một phần sát thương của lần trúng trước đó.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 lần nảy • 22% sát thương lần trước."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "1 lần nảy • 33% sát thương lần trước."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "2 lần nảy • 33% sát thương lần trước."
+      }
+    ]
+  },
+  {
+    "name": "Trickshot",
+    "englishName": "Trickshot",
+    "breakpoints": "2,4",
+    "icon": "🏹",
+    "iconUrl": "",
+    "description": "Kỹ năng của tướng Xạ Thuật Sư nảy sang mục tiêu khác. Mỗi lần nảy gây một phần sát thương của lần trúng trước đó.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 lần nảy • 30% sát thương của đòn trước."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "2 lần nảy • 45% sát thương của đòn trước."
+      }
+    ]
+  },
+  {
+    "name": "Tái Diễn",
+    "englishName": "Encore",
+    "breakpoints": "2,4",
+    "icon": "🔄",
+    "iconUrl": "",
+    "description": "Khi tướng Tái Diễn tung kỹ năng, họ tung lại kỹ năng đó ngay lập tức với hiệu lực thấp hơn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Tung lại kỹ năng với 25% hiệu lực."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Tung lại kỹ năng với 50% hiệu lực."
+      }
+    ]
+  },
+  {
+    "name": "Encore",
+    "englishName": "Encore",
+    "breakpoints": "2,4,6",
+    "icon": "🔄",
+    "iconUrl": "",
+    "description": "Khi tướng Tái Diễn tung kỹ năng, họ tung lại kỹ năng đó ngay lập tức với hiệu lực giảm.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Tung lại kỹ năng với 25% hiệu lực."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Tung lại kỹ năng với 45% hiệu lực."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Tung lại kỹ năng với 70% hiệu lực!"
+      }
+    ]
+  },
+  {
+    "name": "Pop Bãi Biển",
+    "englishName": "Beach Pop",
+    "breakpoints": "3,5,7",
+    "icon": "🏖️",
+    "iconUrl": "",
+    "description": "Nhận nhạc cụ có thể đặt trên bàn đấu. Mỗi nhạc cụ cho tướng ở các ô liền kề hiệu ứng riêng. Tướng Pop Bãi Biển nhận gấp đôi hiệu ứng.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "Trống Bongo: Hồi Năng Lượng và tăng sát thương cho các ô liền kề."
+      },
+      {
+        "level": 5,
+        "badge": "silver",
+        "desc": "Sáo Pan: Tăng tốc độ hồi máu cho các ô liền kề."
+      },
+      {
+        "level": 7,
+        "badge": "gold",
+        "desc": "Chọn một nhạc cụ để cả đội nhận toàn bộ hiệu ứng độc quyền!"
+      }
+    ]
+  },
+  {
+    "name": "Beach Pop",
+    "englishName": "Beach Pop",
+    "breakpoints": "2,4,6,8",
+    "icon": "🏖️",
+    "iconUrl": "",
+    "description": "Nhận nhạc cụ bãi biển đặt trên sân đấu ban hiệu ứng đặc biệt cho đồng minh kế cận.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 Nhạc cụ bãi biển: Hồi năng lượng."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "2 Nhạc cụ bãi biển: Hồi máu và tăng sát thương."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "3 Nhạc cụ bãi biển: Ban lá chắn và miễn khống chế."
+      },
+      {
+        "level": 8,
+        "badge": "prismatic",
+        "desc": "Toàn bộ sàn đấu hóa bãi biển nhiệt đới!"
+      }
+    ]
+  },
+  {
+    "name": "Vệ Sĩ",
+    "englishName": "Bodyguard",
+    "breakpoints": "2,4,6",
+    "icon": "🛡️",
+    "iconUrl": "",
+    "description": "Vệ Sĩ nhận thêm Giáp và Kháng Phép. Khi còn ít nhất 1 Vệ Sĩ trụ lại, các đồng minh khác nhận 15 Giáp và Kháng Phép.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+37 Giáp và Kháng Phép."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+70 Giáp và Kháng Phép."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+130 Giáp và Kháng Phép."
+      }
+    ]
+  },
+  {
+    "name": "Bodyguard",
+    "englishName": "Bodyguard",
+    "breakpoints": "2,4,6,8",
+    "icon": "🛡️",
+    "iconUrl": "",
+    "description": "Vệ Sĩ nhận thêm Giáp và Kháng Phép, bảo hộ các đồng minh tuyến sau khi còn sống sót.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+35 Giáp & Kháng Phép."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+70 Giáp & Kháng Phép."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+120 Giáp & Kháng Phép."
+      },
+      {
+        "level": 8,
+        "badge": "prismatic",
+        "desc": "+250 Giáp & Kháng Phép, giảm 50% sát thương nhận vào."
+      }
+    ]
+  },
+  {
+    "name": "Biên Đạo",
+    "englishName": "Choreographer",
+    "breakpoints": "2,3,4,5",
+    "icon": "💃",
+    "iconUrl": "",
+    "description": "Đầu giao tranh, đồng minh ở 2 hàng đầu nhận Lá Chắn. Các đồng minh còn lại nhận Khuếch Đại Sát Thương. Tướng Biên Đạo nhận gấp đôi hiệu ứng.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "175 Lá Chắn / 8% Khuếch Đại Sát Thương."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "250 Lá Chắn / 12% Khuếch Đại Sát Thương."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "375 Lá Chắn / 16% Khuếch Đại Sát Thương."
+      },
+      {
+        "level": 5,
+        "badge": "prismatic",
+        "desc": "550 Lá Chắn / 20% Khuếch Đại Sát Thương."
+      }
+    ]
+  },
+  {
+    "name": "Choreographer",
+    "englishName": "Choreographer",
+    "breakpoints": "2,4,6",
+    "icon": "💃",
+    "iconUrl": "",
+    "description": "Đầu giao tranh, 2 hàng đầu nhận Lá Chắn, 2 hàng sau nhận Khuếch Đại Sát Thương.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "180 Lá Chắn / 10% Khuếch Đại ST."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "380 Lá Chắn / 18% Khuếch Đại ST."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "650 Lá Chắn / 30% Khuếch Đại ST."
+      }
+    ]
+  },
+  {
+    "name": "Rock",
+    "englishName": "Rock",
+    "breakpoints": "3,4,5,6",
+    "icon": "🎸",
+    "iconUrl": "",
+    "description": "Tướng Rock triệu hồi Tượng Thần Hỏa Ngục giáng xuống sàn đấu, hất tung kẻ địch và thiêu đốt sát thương chuẩn.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "Tượng hất tung tướng đối phương cạnh nó khi xuất hiện."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Phạm vi hất tung tăng gấp đôi. Gây Thiêu Đốt 1% Máu và giảm hồi phục 33%."
+      },
+      {
+        "level": 5,
+        "badge": "gold",
+        "desc": "Nâng cấp kỹ năng vũ bão của Tượng Thần."
+      },
+      {
+        "level": 6,
+        "badge": "prismatic",
+        "desc": "Tượng tăng Tốc Độ Đánh cho tướng Rock, hồi máu bằng 8% sát thương tướng Rock gây ra."
+      }
+    ]
+  },
+  {
+    "name": "Chủ Xướng",
+    "englishName": "Frontman",
+    "breakpoints": "2,4,6",
+    "icon": "🎤",
+    "iconUrl": "",
+    "description": "Cả đội nhận thêm 100 Máu tối đa. Tướng Chủ Xướng nhận thêm Máu tối đa và lượng này tăng mạnh sau lần tung kỹ năng đầu tiên.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+15% Máu -> +30% Máu sau khi tung chiêu."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+22% Máu -> +45% Máu sau khi tung chiêu."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+35% Máu -> +70% Máu sau khi tung chiêu."
+      }
+    ]
+  },
+  {
+    "name": "Frontman",
+    "englishName": "Frontman",
+    "breakpoints": "2,4,6,8",
+    "icon": "🎤",
+    "iconUrl": "",
+    "description": "Cả đội nhận Máu tối đa. Tướng Chủ Xướng nhận thêm Máu tối đa và bùng nổ sau lần tung kỹ năng đầu tiên.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+15% Máu tối đa."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+30% Máu tối đa."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+55% Máu tối đa."
+      },
+      {
+        "level": 8,
+        "badge": "prismatic",
+        "desc": "+100% Máu tối đa và bất tử trong 2 giây đầu."
+      }
+    ]
+  },
+  {
+    "name": "Quản Lý",
+    "englishName": "Manager",
+    "breakpoints": "2,3,4",
+    "icon": "💼",
+    "iconUrl": "",
+    "description": "Nhận 1 Ô Tâm Điểm. Đầu giao tranh, tướng đứng trên ô được tăng Hồi Năng Lượng và nhận thêm Máu tối đa.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 Ô Tâm Điểm, +15% Máu tối đa."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "1 Ô Tâm Điểm, +20% Máu tối đa."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "1 Ô Tâm Điểm, +25% Máu tối đa và hồi 3 Năng lượng/giây."
+      }
+    ]
+  },
+  {
+    "name": "Manager",
+    "englishName": "Manager",
+    "breakpoints": "2,3",
+    "icon": "💼",
+    "iconUrl": "",
+    "description": "Tạo ô tâm điểm trên sân khấu ban Máu và Năng Lượng cho ngôi sao đứng trên ô.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 Ô Tâm Điểm: +15% Máu tối đa."
+      },
+      {
+        "level": 3,
+        "badge": "gold",
+        "desc": "1 Ô Tâm Điểm: +30% Máu tối đa và +4 Năng lượng/giây."
+      }
+    ]
+  },
+  {
+    "name": "Ionic Spark",
+    "englishName": "Ionic Spark",
+    "breakpoints": "3,5,7,9",
+    "icon": "⚡",
+    "iconUrl": "",
+    "description": "Người hâm mộ tụ tập sát sân khấu và gửi quà cho Ionic Spark mỗi 4 giây. Thành viên nhận thêm Máu tối đa.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "+100 Máu. Thư cổ vũ hồi 2% Máu tối đa và tăng 7% Tốc Độ Đánh."
+      },
+      {
+        "level": 5,
+        "badge": "silver",
+        "desc": "+250 Máu. Quà riêng tăng 25% Sức Mạnh Công Kích hoặc 25% Sức Mạnh Phép Thuật."
+      },
+      {
+        "level": 7,
+        "badge": "gold",
+        "desc": "+550 Máu. Mỗi lần hạ gục của cả đội tăng tiến độ biểu diễn. Hoàn thành để nhận quà."
+      },
+      {
+        "level": 9,
+        "badge": "prismatic",
+        "desc": "Lăng Kính: Mỗi 4 giây, người hâm mộ ùa qua bàn đấu, cuốn theo vài tướng đối phương và có cơ hội đưa họ về hàng chờ."
+      }
+    ]
+  },
+  {
+    "name": "Tạo Hit",
+    "englishName": "Hitmaker",
+    "breakpoints": "2,4",
+    "icon": "🎯",
+    "iconUrl": "",
+    "description": "Tướng Tạo Hit nhận Sức Mạnh Công Kích. Những tướng Tạo Hit gây nhiều sát thương nhất ở vòng trước trở thành Ngôi Sao và nhận thêm SMCK.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 Ngôi Sao nhận thêm 25% SMCK."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "2 Ngôi Sao nhận thêm 55% SMCK."
+      }
+    ]
+  },
+  {
+    "name": "Hitmaker",
+    "englishName": "Hitmaker",
+    "breakpoints": "2,4,6",
+    "icon": "🎯",
+    "iconUrl": "",
+    "description": "Tướng Tạo Hit nhận Sức Mạnh Công Kích. Tướng gây sát thương cao nhất hóa thành Ngôi Sao sàn diễn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "1 Ngôi Sao (+20% SMCK)."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "2 Ngôi Sao (+45% SMCK)."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "3 Ngôi Sao (+80% SMCK) và đạn nổ lan diện rộng."
+      }
+    ]
+  },
+  {
+    "name": "EDM",
+    "englishName": "EDM",
+    "breakpoints": "2,3,4,5",
+    "icon": "🎧",
+    "iconUrl": "",
+    "description": "Kỹ năng của tướng EDM được cường hóa, tung chiêu nhanh hơn và uy lực hơn. Nhận Máy Chọn Mẫu EDM để sao chép kỹ năng.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Kỹ năng tung nhanh hơn 15%, tăng 10% uy lực."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Kỹ năng tung nhanh hơn 25%, tăng 20% uy lực."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Kỹ năng tung nhanh hơn 40%, tăng 35% uy lực."
+      },
+      {
+        "level": 5,
+        "badge": "prismatic",
+        "desc": "Kỹ năng tung nhanh hơn 55%, tăng 60% uy lực và gây choáng."
+      }
+    ]
+  },
+  {
+    "name": "R&B",
+    "englishName": "R&B",
+    "breakpoints": "1,2",
+    "icon": "🎵",
+    "iconUrl": "",
+    "description": "Giảm sát thương kỹ năng phải chịu và liên kết linh hồn giữa Mel và Rell.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "Cả đội giảm 6% sát thương kỹ năng phải chịu."
+      },
+      {
+        "level": 2,
+        "badge": "gold",
+        "desc": "Mel và Rell liên kết linh hồn: Rell gánh 70% sát thương cho Mel và hồi máu bằng 15% sát thương Mel gây ra."
+      }
+    ]
+  },
+  {
+    "name": "Hyperpop",
+    "englishName": "Hyperpop",
+    "breakpoints": "1,2,3,4",
+    "icon": "🍭",
+    "iconUrl": "",
+    "description": "Sau giao tranh, nhận điểm Hype theo cấp sao và mạng hạ gục. Tướng Hyperpop nhận thêm Máu tối đa và Tốc Độ Đánh.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "+50 Máu và +5% Tốc Độ Đánh."
+      },
+      {
+        "level": 2,
+        "badge": "silver",
+        "desc": "+100 Máu và +10% Tốc Độ Đánh."
+      },
+      {
+        "level": 3,
+        "badge": "gold",
+        "desc": "+200 Máu và +15% Tốc Độ Đánh."
+      },
+      {
+        "level": 4,
+        "badge": "prismatic",
+        "desc": "+300 Máu và +20% Tốc Độ Đánh. Tặng quà đặc biệt khi thăng bậc Hype!"
+      }
+    ]
+  },
+  {
+    "name": "Pháp Sư",
+    "englishName": "Arcanist",
+    "breakpoints": "2,4,6",
+    "icon": "✨",
+    "iconUrl": "",
+    "description": "Cả đội nhận Sức Mạnh Phép Thuật. Tướng Pháp Sư nhận lượng lớn hơn rất nhiều.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Cả đội 12% SMPT • Pháp Sư 25% SMPT."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Cả đội 18% SMPT • Pháp Sư 50% SMPT."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Cả đội 30% SMPT • Pháp Sư 70% SMPT."
+      }
+    ]
+  },
+  {
+    "name": "Arcanist",
+    "englishName": "Arcanist",
+    "breakpoints": "2,4,6,8",
+    "icon": "✨",
+    "iconUrl": "",
+    "description": "Cả đội nhận Sức Mạnh Phép Thuật. Tướng Pháp Sư nhận thêm lượng lớn SMPT.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Cả đội +15 SMPT • Pháp Sư +30 SMPT."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Cả đội +25 SMPT • Pháp Sư +60 SMPT."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Cả đội +40 SMPT • Pháp Sư +95 SMPT."
+      },
+      {
+        "level": 8,
+        "badge": "prismatic",
+        "desc": "Cả đội +70 SMPT • Pháp Sư +150 SMPT, tung chiêu nhân đôi!"
+      }
+    ]
+  },
+  {
+    "name": "Dũng Sĩ",
+    "englishName": "Juggernaut",
+    "breakpoints": "2,4,6",
+    "icon": "🛡️",
+    "iconUrl": "",
+    "description": "Cả đội nhận Chống Chịu. Tướng Dũng Sĩ nhận nhiều Chống Chịu hơn, chỉ số này tăng thêm theo lượng Máu đã mất.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "15% đến 28% Giảm Sát Thương Chống Chịu."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "22% đến 40% Giảm Sát Thương Chống Chịu."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "30% đến 48% Giảm Sát Thương Chống Chịu."
+      }
+    ]
+  },
+  {
+    "name": "Juggernaut",
+    "englishName": "Juggernaut",
+    "breakpoints": "2,4,6",
+    "icon": "🛡️",
+    "iconUrl": "",
+    "description": "Cả đội nhận Giảm Sát Thương. Tướng Dũng Sĩ nhận thêm nhiều hơn theo lượng Máu đã mất.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "15% - 28% Giảm Sát Thương."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "22% - 40% Giảm Sát Thương."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "30% - 48% Giảm Sát Thương."
+      }
+    ]
+  },
+  {
+    "name": "Illbeats",
+    "englishName": "Illbeats",
+    "breakpoints": "2,4,6",
+    "icon": "🎚️",
+    "iconUrl": "",
+    "description": "Mở Bàn Phối Âm Illbeats điều chỉnh chỉ số cho cả đội bằng cách phân bổ Âm Lượng vào 4 kênh: Máu, SMCK, SMPT, Vàng.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Nhận 10 điểm Âm Lượng phân bổ vào 4 kênh."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Nhận 22 điểm Âm Lượng phân bổ vào 4 kênh."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Nhận 40 điểm Âm Lượng, tối đa hóa cả 4 kênh cùng lúc!"
+      }
+    ]
+  },
+  {
+    "name": "Cổ Phong",
+    "englishName": "Gu Feng",
+    "breakpoints": "2,3,4",
+    "icon": "🪕",
+    "iconUrl": "",
+    "description": "Khi tiến lên Thiên Giới, cả đội mạnh dần theo cấp người chơi.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Mỗi cấp người chơi cho 2% SMCK & SMPT, cùng 2 Giáp và Kháng Phép."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Tướng Cổ Phong nhận 50% lượng chỉ số cộng thêm."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Chọn 1 trong 2 Cuộn Chú để trang bị cho tướng Cổ Phong. Một cuộn mở đường lên cấp 11."
+      }
+    ]
+  },
+  {
+    "name": "Gu Feng",
+    "englishName": "Gu Feng",
+    "breakpoints": "2,4,6",
+    "icon": "🪕",
+    "iconUrl": "",
+    "description": "Cả đội mạnh dần theo cấp người chơi, nhận thêm SMCK, SMPT, Giáp và Kháng Phép.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Mỗi cấp cho +2% SMCK & SMPT, +2 Giáp & Kháng Phép."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Mỗi cấp cho +3.5% SMCK & SMPT, +4 Giáp & Kháng Phép."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Mỗi cấp cho +6% SMCK & SMPT, +8 Giáp & Kháng Phép, mở giới hạn cấp 11."
+      }
+    ]
+  },
+  {
+    "name": "Cổ Điển",
+    "englishName": "Classical",
+    "breakpoints": "2,4,6",
+    "icon": "🎻",
+    "iconUrl": "",
+    "description": "Tướng Cổ Điển Mê Hoặc kẻ địch theo cách riêng và nhận Khuếch Đại Sát Thương. Mỗi 6 giây, hiệu ứng này tăng thêm 1% cho mỗi kẻ địch bị Mê Hoặc.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "8% Khuếch Đại Sát Thương. Kẻ địch bị Mê Hoặc gây ít hơn 10 sát thương."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "15% Khuếch Đại Sát Thương. Kẻ địch bị Mê Hoặc ném hoa hồng hồi máu cho tướng Cổ Điển thấp máu nhất khi chết."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "25% Khuếch Đại Sát Thương. Kẻ địch bị Mê Hoặc có 15% cơ hội gia nhập hàng chờ của bạn khi bị hạ gục."
+      }
+    ]
+  },
+  {
+    "name": "Classical",
+    "englishName": "Classical",
+    "breakpoints": "2,4,6,8",
+    "icon": "🎻",
+    "iconUrl": "",
+    "description": "Mê Hoặc đối thủ và tăng Khuếch Đại Sát Thương theo thời gian giao tranh.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+8% Khuếch Đại Sát Thương."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+16% Khuếch Đại Sát Thương, hoa hồng hồi máu."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+28% Khuếch Đại Sát Thương, bắt tướng địch về hàng chờ."
+      },
+      {
+        "level": 8,
+        "badge": "prismatic",
+        "desc": "+50% Khuếch Đại Sát Thương, mê hoặc toàn bộ đội hình đối phương!"
+      }
+    ]
+  },
+  {
+    "name": "Đồng Quê",
+    "englishName": "Country",
+    "breakpoints": "1,3,5,7",
+    "icon": "🤠",
+    "iconUrl": "",
+    "description": "Khi nhận sát thương bằng một phần Máu tối đa, tích thêm Nghị Lực. Khi tích đủ, triệu hồi Ngựa Chiến Đồng Quê càn quét sàn đấu.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "Tích Nghị Lực nhận thêm Chống Chịu."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Triệu hồi Ngựa Chiến Đồng Quê giáng đòn húc ngã kẻ địch."
+      },
+      {
+        "level": 5,
+        "badge": "gold",
+        "desc": "Ngựa Chiến nhận kỹ năng húc sét và hồi máu cho cả đội."
+      },
+      {
+        "level": 7,
+        "badge": "prismatic",
+        "desc": "Triệu hồi Thần Ngựa Chiến Hắc Ám hủy diệt toàn sàn đấu!"
+      }
+    ]
+  },
+  {
+    "name": "Country",
+    "englishName": "Country",
+    "breakpoints": "1,3,5,7",
+    "icon": "🤠",
+    "iconUrl": "",
+    "description": "Tích lũy Nghị Lực triệu hồi Ngựa Chiến Đồng Quê càn quét sàn đấu.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "Tích Nghị Lực nhận thêm Chống Chịu."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "Triệu hồi Ngựa Chiến Đồng Quê."
+      },
+      {
+        "level": 5,
+        "badge": "gold",
+        "desc": "Ngựa Chiến cường hóa giáp và kỹ năng."
+      },
+      {
+        "level": 7,
+        "badge": "prismatic",
+        "desc": "Thần Ngựa Chiến Hắc Ám hủy diệt toàn sàn đấu!"
+      }
+    ]
+  },
+  {
+    "name": "8-Bit",
+    "englishName": "8-Bit",
+    "breakpoints": "2,4,6",
+    "icon": "🕹️",
+    "iconUrl": "",
+    "description": "Sát thương cả đội gây ra mỗi vòng đấu được cộng dồn vào điểm 8-Bit. Tướng 8-Bit nhận thêm SMCK. Phá kỷ lục điểm nhận thưởng lớn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+4.5% SMCK mỗi mốc kỷ lục điểm."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+7.5% SMCK mỗi mốc kỷ lục điểm."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+12% SMCK mỗi mốc kỷ lục điểm. Đạt điểm tối đa nhận Máy Chơi Game Siêu Cấp!"
+      }
+    ]
+  },
+  {
+    "name": "Emo",
+    "englishName": "Emo",
+    "breakpoints": "2,4,6",
+    "icon": "🖤",
+    "iconUrl": "",
+    "description": "Tướng Emo giảm năng lượng tối đa. Mỗi khi đồng minh hy sinh, tướng Emo nhận thêm Năng Lượng.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "Giảm 10 Năng lượng tối đa, hồi 10 Năng lượng khi đồng minh ngã xuống."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "Giảm 20 Năng lượng tối đa, hồi 20 Năng lượng khi đồng minh ngã xuống."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "Giảm 35 Năng lượng tối đa, hồi 35 Năng lượng và nhận thêm 25 SMPT."
+      }
+    ]
+  },
+  {
+    "name": "Disco",
+    "englishName": "Disco",
+    "breakpoints": "3,4,5,6",
+    "icon": "🪩",
+    "iconUrl": "",
+    "description": "Triệu hồi Quả Cầu Disco có thể di chuyển. Tướng đứng cạnh nhận Tốc Độ Đánh và hồi Máu mỗi 3 giây.",
+    "tiers": [
+      {
+        "level": 3,
+        "badge": "bronze",
+        "desc": "+10% Tốc Độ Đánh, hồi 2% Máu tối đa mỗi 3s."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+18% Tốc Độ Đánh, hồi 3% Máu tối đa mỗi 3s."
+      },
+      {
+        "level": 5,
+        "badge": "gold",
+        "desc": "Có 2 Quả Cầu Disco, +25% Tốc Độ Đánh, hồi 4% Máu tối đa."
+      },
+      {
+        "level": 6,
+        "badge": "prismatic",
+        "desc": "Cơn Sốt Disco: +45% Tốc Độ Đánh, hồi 6% Máu tối đa mỗi 3s!"
+      }
+    ]
+  },
+  {
+    "name": "Tango",
+    "englishName": "Tango",
+    "breakpoints": "1,2",
+    "icon": "🌹",
+    "iconUrl": "",
+    "description": "Twisted Fate chọn đồng minh gần nhất làm bạn nhảy Tango. Cả hai nhận 15% Tốc Độ Đánh, áp dụng Thiêu Đốt 1% và Giảm Hồi Phục 33%.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "+15% Tốc Độ Đánh cho cặp bạn nhảy, áp dụng Thiêu Đốt và Giảm Hồi Phục."
+      },
+      {
+        "level": 2,
+        "badge": "gold",
+        "desc": "+30% Tốc Độ Đánh, hiệu ứng Thiêu Đốt nhân đôi!"
+      }
+    ]
+  },
+  {
+    "name": "Synthwave",
+    "englishName": "Synthwave",
+    "breakpoints": "1,2,4",
+    "icon": "🎹",
+    "iconUrl": "",
+    "description": "Khi Garen được hồi máu, anh cũng hồi cho một đồng minh ở gần một phần lượng hồi phục vừa nhận.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "Hồi 35% lượng máu nhận được cho 1 đồng minh kế cận."
+      },
+      {
+        "level": 2,
+        "badge": "silver",
+        "desc": "Hồi 60% lượng máu nhận được cho 2 đồng minh kế cận."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Hồi 100% lượng máu nhận được cho toàn bộ đồng minh xung quanh!"
+      }
+    ]
+  },
+  {
+    "name": "Melodic Heart",
+    "englishName": "Melodic Heart",
+    "breakpoints": "1",
+    "icon": "💖",
+    "iconUrl": "",
+    "description": "Trong 15 giây đầu giao tranh, Gwen mạnh nhất của bạn không thể bị chọn làm mục tiêu của đòn đánh và nhận 10% Chống Chịu. Đồng minh trong phạm vi 1 ô quanh Gwen cũng nhận 10% Chống Chịu.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Miễn nhiễm chỉ định trong 15s đầu và +10% Chống Chịu cho bản thân cùng đồng minh kề cạnh."
+      }
+    ]
+  },
+  {
+    "name": "One Monster Band",
+    "englishName": "One Monster Band",
+    "breakpoints": "1",
+    "icon": "🐲",
+    "iconUrl": "",
+    "description": "Baron Nashor là ban nhạc quái vật độc nhất vô nhị. Chiếm 2 vị trí trên bàn cờ, đòn đánh và kỹ năng phun axit đốt cháy toàn bộ kẻ địch trên diện rộng.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "prismatic",
+        "desc": "+100% Máu tối đa, miễn nhiễm khống chế và phun axit tàn phá toàn sàn đấu."
+      }
+    ]
+  },
+  {
+    "name": "Boy Band",
+    "englishName": "Boy Band",
+    "breakpoints": "1",
+    "icon": "🕺",
+    "iconUrl": "",
+    "description": "Rakan tạo nhịp điệu sân khấu, khiêu vũ lướt qua kẻ địch và hất tung chúng trong ánh hào quang rực rỡ.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Khiêu vũ nhận lá chắn và hất tung đối thủ gần nhất trong 1.5 giây."
+      }
+    ]
+  },
+  {
+    "name": "Producer",
+    "englishName": "Producer",
+    "breakpoints": "1",
+    "icon": "🎛️",
+    "iconUrl": "",
+    "description": "Sona không chiếm suất đội hình. Khi ra sân, bạn chọn một bản nhạc để hợp tác. Sona nhận tộc/hệ và cường hóa kỹ năng theo bản nhạc đó. Chuyển toàn bộ SMCK và Tốc Độ Đánh cộng thêm thành SMPT.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "prismatic",
+        "desc": "Không tốn slot đội hình, cho phép chọn bài nhạc Hồi Máu / Tốc Độ Đánh / Sát Thương Phép."
+      }
+    ]
+  },
+  {
+    "name": "Record Mogul",
+    "englishName": "Record Mogul",
+    "breakpoints": "1",
+    "icon": "🎙️",
+    "iconUrl": "",
+    "description": "Nhận 1 Hợp Đồng Thu Âm để chọn một Siêu Sao. Siêu Sao nhận 10% Khuếch Đại Sát Thương. Mỗi lần Siêu Sao tham gia hạ gục, Dr. Mundo nhận thêm Máu vĩnh viễn.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Mở khóa cơ chế Hợp Đồng Thu Âm Siêu Sao, tích lũy Máu vĩnh viễn."
+      }
+    ]
+  },
+  {
+    "name": "Collab",
+    "englishName": "Collab",
+    "breakpoints": "2,3,4,5",
+    "icon": "🤝",
+    "iconUrl": "",
+    "description": "Các nghệ sĩ hợp tác cùng sáng tác bài hit, cộng dồn hào quang âm nhạc tăng sát thương và năng lượng cho đồng minh.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+10% Sát thương và hồi 2 Năng lượng/giây."
+      },
+      {
+        "level": 3,
+        "badge": "silver",
+        "desc": "+18% Sát thương và hồi 4 Năng lượng/giây."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "+28% Sát thương và hồi 6 Năng lượng/giây."
+      },
+      {
+        "level": 5,
+        "badge": "prismatic",
+        "desc": "+45% Sát thương và kích hoạt hào quang sân khấu toàn bản đồ!"
+      }
+    ]
+  },
+  {
+    "name": "Slayer",
+    "englishName": "Slayer",
+    "breakpoints": "2,4,6",
+    "icon": "⚔️",
+    "iconUrl": "",
+    "description": "Tướng Đồ Tể nhận Hút Máu Toàn Phần và gây thêm sát thương lên mục tiêu dưới 50% Máu.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "12% Hút máu, +20% Sát thương cộng thêm."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "20% Hút máu, +40% Sát thương cộng thêm."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "30% Hút máu, +75% Sát thương cộng thêm."
+      }
+    ]
+  },
+  {
+    "name": "Renegade",
+    "englishName": "Renegade",
+    "breakpoints": "2,4,6",
+    "icon": "💥",
+    "iconUrl": "",
+    "description": "Tướng Nổi Loạn gây thêm sát thương. Tướng sống sót cuối cùng nhận thêm sát thương cực lớn.",
+    "tiers": [
+      {
+        "level": 2,
+        "badge": "bronze",
+        "desc": "+15% Sát thương, tướng cuối cùng sống sót +25%."
+      },
+      {
+        "level": 4,
+        "badge": "silver",
+        "desc": "+30% Sát thương, tướng cuối cùng sống sót +45%."
+      },
+      {
+        "level": 6,
+        "badge": "gold",
+        "desc": "+50% Sát thương, tướng cuối cùng sống sót +75%."
+      }
+    ]
+  },
+  {
+    "name": "Mariachi",
+    "englishName": "Mariachi",
+    "breakpoints": "1",
+    "icon": "🎺",
+    "iconUrl": "",
+    "description": "Giai điệu rộn ràng khuấy động đấu trường, làm chậm đòn đánh kẻ địch xung quanh.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Giảm 25% Tốc độ đánh đối thủ kế cận."
+      }
+    ]
+  },
+  {
+    "name": "Beat Master",
+    "englishName": "Beat Master",
+    "breakpoints": "1",
+    "icon": "🥁",
+    "iconUrl": "",
+    "description": "Làm chủ nhịp trống trận, mỗi đòn đánh thứ 3 giáng sấm sét gây choáng diện rộng.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Đòn đánh thứ 3 giáng sấm sét gây sát thương phép và choáng 1s."
+      }
+    ]
+  },
+  {
+    "name": "Hype Man",
+    "englishName": "Hype Man",
+    "breakpoints": "1",
+    "icon": "📣",
+    "iconUrl": "",
+    "description": "Tiếp lửa cho đồng đội, hồi 15 năng lượng cho chủ lực mạnh nhất ở đầu giao tranh.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Hồi 15 Năng lượng ban đầu cho tướng chủ lực."
+      }
+    ]
+  },
+  {
+    "name": "Goth",
+    "englishName": "Goth",
+    "breakpoints": "1,2,4",
+    "icon": "🖤",
+    "iconUrl": "",
+    "description": "Ám ảnh bóng tối, tướng địch tử trận để lại bóng ma gây sát thương phép duy trì.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "bronze",
+        "desc": "Triệu hồi bóng ma ám ảnh khi có kẻ địch ngã xuống."
+      },
+      {
+        "level": 2,
+        "badge": "silver",
+        "desc": "Bóng ma gây thêm 30% sát thương diện rộng."
+      },
+      {
+        "level": 4,
+        "badge": "gold",
+        "desc": "Bóng ma phát nổ gây sát thương phép khổng lồ."
+      }
+    ]
+  },
+  {
+    "name": "Composer",
+    "englishName": "Composer",
+    "breakpoints": "1",
+    "icon": "🎼",
+    "iconUrl": "",
+    "description": "Tự viết nên bản giao hưởng quyết định vận mệnh trận đấu.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Tăng 25% hiệu ứng cho tất cả các Tộc/Hệ đang kích hoạt."
+      }
+    ]
+  },
+  {
+    "name": "Indie",
+    "englishName": "Indie",
+    "breakpoints": "1",
+    "icon": "🎸",
+    "iconUrl": "",
+    "description": "Tự do sáng tạo, không phụ thuộc đồng đội, nhận thêm 30% SMCK & SMPT khi đứng riêng lẻ.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "+30% SMCK & SMPT khi không có đồng minh kề cạnh trong 1 ô."
+      }
+    ]
+  },
+  {
+    "name": "Windblessed",
+    "englishName": "Windblessed",
+    "breakpoints": "1",
+    "icon": "💨",
+    "iconUrl": "",
+    "description": "Gió thần che chở, né tránh đòn đánh vật lý đầu tiên của đối thủ.",
+    "tiers": [
+      {
+        "level": 1,
+        "badge": "gold",
+        "desc": "Né tránh đòn đánh sát thương đầu tiên trong trận đấu."
+      }
+    ]
+  }
+]
